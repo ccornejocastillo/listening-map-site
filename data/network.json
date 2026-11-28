@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-11-27T15:24:49Z",
+  "generated_at": "2026-11-28T11:56:33Z",
   "nodes": [
+    {
+      "id": "2CgdffHkvt7WJM5IGuaUa3",
+      "name": "González y los Asistentes",
+      "kind": "yours",
+      "weight": 3,
+      "favorite": true
+    },
     {
       "id": "1w5Kfo2jwwIPruYS2UWh56",
       "name": "Pearl Jam",
@@ -40,13 +47,6 @@
       "weight": 2,
       "favorite": false,
       "scene": "s5"
-    },
-    {
-      "id": "2CgdffHkvt7WJM5IGuaUa3",
-      "name": "González y los Asistentes",
-      "kind": "yours",
-      "weight": 2,
-      "favorite": true
     },
     {
       "id": "06Q5VlSAku57lFzyME3HrM",
@@ -151,14 +151,6 @@
       "scene": "s3"
     },
     {
-      "id": "5MsYlytV6rgcW1BB261xBS",
-      "name": "Dope Smoker",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s4"
-    },
-    {
       "id": "2awB7Ol181cocZcLLNBBAh",
       "name": "Fazerdaze",
       "kind": "yours",
@@ -177,6 +169,13 @@
     {
       "id": "6CLbqb5cObaXRBi4qvcKmO",
       "name": "Gnome",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
+    },
+    {
+      "id": "5H88ECGf9hb6CqElLAKgld",
+      "name": "Hesse Kassel",
       "kind": "yours",
       "weight": 1,
       "favorite": false
@@ -319,14 +318,6 @@
       "scene": "s9"
     },
     {
-      "id": "6aVjo0xHSiuW5hkasoYSR3",
-      "name": "Melvins",
-      "kind": "rec",
-      "weight": 2,
-      "favorite": false,
-      "scene": "s4"
-    },
-    {
       "id": "2UazAtjfzqBF0Nho2awK4z",
       "name": "Stone Temple Pilots",
       "kind": "rec",
@@ -341,6 +332,13 @@
       "weight": 1,
       "favorite": false,
       "scene": "s2"
+    },
+    {
+      "id": "3j7kmtxJ0aptdHr9ZCnEkp",
+      "name": "Bestia Bebé",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false
     },
     {
       "id": "5M52tdBnJaKSvOpJGz8mfZ",
@@ -383,12 +381,27 @@
       "scene": "s1"
     },
     {
+      "id": "6aVjo0xHSiuW5hkasoYSR3",
+      "name": "Melvins",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false,
+      "scene": "s4"
+    },
+    {
       "id": "5NXHXK6hOCotCF8lvGM1I0",
       "name": "Porcupine Tree",
       "kind": "rec",
       "weight": 1,
       "favorite": false,
       "scene": "s9"
+    },
+    {
+      "id": "6liAMWkVf5LH7YR9yfFy1Y",
+      "name": "Portishead",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false
     },
     {
       "id": "1l2cyuwystFDLEnXr254a1",
@@ -494,6 +507,16 @@
     {
       "source": "17WostYl0Ep0nyJmA0m2ds",
       "target": "65dGLGjkw3UbddUg2GKQoZ",
+      "kind": "anchor"
+    },
+    {
+      "source": "5rLsN2LxYaEPLa1N7I2mPB",
+      "target": "3j7kmtxJ0aptdHr9ZCnEkp",
+      "kind": "anchor"
+    },
+    {
+      "source": "4Z8W4fKeB5YxbusRsdQVPb",
+      "target": "6liAMWkVf5LH7YR9yfFy1Y",
       "kind": "anchor"
     },
     {
@@ -834,12 +857,6 @@
     },
     {
       "source": "5M52tdBnJaKSvOpJGz8mfZ",
-      "target": "5MsYlytV6rgcW1BB261xBS",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "5M52tdBnJaKSvOpJGz8mfZ",
       "target": "1Qp56T7n950O3EGMsSl81D",
       "kind": "similar",
       "weight": 1
@@ -921,12 +938,6 @@
       "target": "5rLsN2LxYaEPLa1N7I2mPB",
       "kind": "similar",
       "weight": 1
-    },
-    {
-      "source": "5MsYlytV6rgcW1BB261xBS",
-      "target": "6aVjo0xHSiuW5hkasoYSR3",
-      "kind": "similar",
-      "weight": 2
     },
     {
       "source": "5rLsN2LxYaEPLa1N7I2mPB",

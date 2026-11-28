@@ -1,18 +1,18 @@
 {
   "version": 9,
-  "generated_at": "2026-11-27T15:24:51Z",
+  "generated_at": "2026-11-28T11:56:35Z",
   "window": {
-    "start": "2026-11-20T15:24:51Z",
-    "end": "2026-11-27T15:24:51Z"
+    "start": "2026-11-21T11:56:35Z",
+    "end": "2026-11-28T11:56:35Z"
   },
   "stats": {
-    "tracks": 88,
-    "artists": 37,
+    "tracks": 99,
+    "artists": 41,
     "merged": 0
   },
   "totals": {
-    "tracks": 698,
-    "artists": 128,
+    "tracks": 709,
+    "artists": 131,
     "merged": 2,
     "since": "2026-10-14"
   },
@@ -80,7 +80,7 @@
   "next_batch": "2026-11-30",
   "graph": {
     "start": "2026-10-12",
-    "today": "2026-11-27",
+    "today": "2026-11-28",
     "weeks": [
       {
         "start": "2026-10-12",
@@ -115,7 +115,7 @@
       },
       {
         "start": "2026-10-19",
-        "weight": 3,
+        "weight": 2,
         "top": [
           {
             "artist": "Bersuit Vergarabat",
@@ -274,7 +274,7 @@
         "top": [
           {
             "artist": "Pink Floyd",
-            "weight": 3,
+            "weight": 2,
             "favorite": true
           },
           {
@@ -288,12 +288,12 @@
             "favorite": false
           },
           {
-            "artist": "Gnome",
+            "artist": "Hesse Kassel",
             "weight": 2,
             "favorite": false
           },
           {
-            "artist": "Congelador",
+            "artist": "Gnome",
             "weight": 1,
             "favorite": false
           }
@@ -724,7 +724,7 @@
         ],
         "created": "2026-11-20",
         "end": null,
-        "status": "open"
+        "status": "second look"
       },
       {
         "type": "discovery",
@@ -802,8 +802,8 @@
         "artists": [
           {
             "name": "Bestia Bebé",
-            "played": false,
-            "last_played": null
+            "played": true,
+            "last_played": "2026-11-27"
           }
         ],
         "created": "2026-11-27",
@@ -816,8 +816,8 @@
         "artists": [
           {
             "name": "Portishead",
-            "played": false,
-            "last_played": null
+            "played": true,
+            "last_played": "2026-11-27"
           }
         ],
         "created": "2026-11-27",
