@@ -1,13 +1,13 @@
 {
   "version": 9,
-  "generated_at": "2026-11-29T12:06:38Z",
+  "generated_at": "2026-11-30T14:00:13Z",
   "window": {
-    "start": "2026-11-22T12:06:38Z",
-    "end": "2026-11-29T12:06:38Z"
+    "start": "2026-11-23T14:00:13Z",
+    "end": "2026-11-30T14:00:13Z"
   },
   "stats": {
-    "tracks": 71,
-    "artists": 28,
+    "tracks": 49,
+    "artists": 13,
     "merged": 0
   },
   "totals": {
@@ -17,105 +17,61 @@
     "since": "2026-10-14"
   },
   "batch": {
-    "id": "2026-11-27",
-    "kind": "friday"
+    "id": "2026-11-30",
+    "kind": "monday"
   },
-  "summary": "Your recent listening focused heavily on cumbia, progressive rock, and grunge.",
+  "summary": "You spent the last week rotating through expansive rock and alternative styles, with Pink Floyd, Ghost, and Macha Y El Bloque Depresivo leading your listening days. Your rotation also pulled in heavier currents from Gnome and Hesse Kassel, alongside touches of industrial heaviness and trip-hop texture.",
   "pending": false,
   "recommendations": [
     {
       "type": "heirs",
       "slot": "main",
-      "anchor": "TOOL",
-      "reason": "Caligula's Horse builds complex, rhythmically intricate progressive metal with dynamic vocal shifts and dense guitar arrangements. If TOOL's calculated, expansive compositions appeal to you, their melodic yet heavy soundscapes fit right in.",
+      "anchor": "Pink Floyd",
+      "reason": "Since you have spent time immersed in Pink Floyd's expansive song structures, this band offers a similar journey into melancholic progressive rock with intricate arrangements. The songs build slowly from intimate acoustic spaces into heavy, textured climaxes that will fit right into your current listening habits.",
       "artists": [
         {
-          "artist": "Caligula's Horse",
-          "artist_id": "6Zd7AjXsoLaweP9FHyudVC",
-          "spotify_url": "https://open.spotify.com/artist/6Zd7AjXsoLaweP9FHyudVC"
+          "artist": "The Pineapple Thief",
+          "artist_id": "4lrBMUSk8PiNnCEZfsmPAk",
+          "spotify_url": "https://open.spotify.com/artist/4lrBMUSk8PiNnCEZfsmPAk"
         }
       ]
     },
     {
-      "type": "roots",
+      "type": "heirs",
       "slot": "optional",
-      "anchor": "Pearl Jam",
-      "reason": "Beyond grunge, his solo catalog explores dark folk and blues that echo the introspective acoustic moments of Pearl Jam. His raspy, weathered voice brings a raw emotional weight that strips rock down to its essentials.",
+      "anchor": "TOOL",
+      "reason": "If you want to revisit deep, hypnotic songcraft, Lucid Planet delivers instrumental depth and complex groove dynamics that echo your fascination with rhythm-heavy progressive music.",
       "artists": [
         {
-          "artist": "Mark Lanegan",
-          "artist_id": "1fpXM23IoNckJ7NDAm8YJQ",
-          "spotify_url": "https://open.spotify.com/artist/1fpXM23IoNckJ7NDAm8YJQ"
+          "artist": "Lucid Planet",
+          "artist_id": "5TdXaKb1xnSzfFc0a0SlcW",
+          "spotify_url": "https://open.spotify.com/artist/5TdXaKb1xnSzfFc0a0SlcW"
         }
       ],
       "second_look": true
     },
     {
-      "type": "heirs",
-      "slot": "extra",
-      "anchor": "El Mató a un Policía Motorizado",
-      "reason": "Bestia Bebé carries the same driving guitar hooks and earnest indie rock spirit found in El Mató a un Policía Motorizado. Their songs blend steady motorik rhythms with warm, melodic choruses.",
-      "artists": [
-        {
-          "artist": "Bestia Bebé",
-          "artist_id": "3j7kmtxJ0aptdHr9ZCnEkp",
-          "spotify_url": "https://open.spotify.com/artist/3j7kmtxJ0aptdHr9ZCnEkp"
-        }
-      ]
-    },
-    {
       "type": "roots",
       "slot": "extra",
-      "anchor": "Radiohead",
-      "reason": "Portishead crafts cinematic trip-hop built on vinyl samples, dense atmospheres, and haunting vocals. Moving away from rock, their tense production connects directly to the moody electronic textures of Radiohead.",
+      "anchor": "Bersuit Vergarabat",
+      "reason": "Stepping outside your heavy metal and progressive rotation, this detour connects directly to the South American rock and tropical energy found in Bersuit Vergarabat. It dives into upbeat, brass-heavy Argentinian alternative rock that relies on infectious ensemble singalongs and carnival rhythms.",
       "artists": [
         {
-          "artist": "Portishead",
-          "artist_id": "6liAMWkVf5LH7YR9yfFy1Y",
-          "spotify_url": "https://open.spotify.com/artist/6liAMWkVf5LH7YR9yfFy1Y"
+          "artist": "Los Auténticos Decadentes",
+          "artist_id": "3HrbmsYpKjWH1lzhad7alj",
+          "spotify_url": "https://open.spotify.com/artist/3HrbmsYpKjWH1lzhad7alj"
         }
       ]
     }
   ],
-  "next_batch": "2026-11-30",
+  "next_batch": "2026-12-02",
   "graph": {
-    "start": "2026-10-12",
-    "today": "2026-11-29",
+    "start": "2026-10-19",
+    "today": "2026-11-30",
     "weeks": [
       {
-        "start": "2026-10-12",
-        "weight": 1,
-        "top": [
-          {
-            "artist": "Tokyo Tea Room",
-            "weight": 3,
-            "favorite": false
-          },
-          {
-            "artist": "Bersuit Vergarabat",
-            "weight": 1,
-            "favorite": true
-          },
-          {
-            "artist": "Pearl Jam",
-            "weight": 1,
-            "favorite": true
-          },
-          {
-            "artist": "Grupo Fantasia",
-            "weight": 1,
-            "favorite": false
-          },
-          {
-            "artist": "AKHÅSHA",
-            "weight": 1,
-            "favorite": false
-          }
-        ]
-      },
-      {
         "start": "2026-10-19",
-        "weight": 3,
+        "weight": 2,
         "top": [
           {
             "artist": "Bersuit Vergarabat",
@@ -146,7 +102,7 @@
       },
       {
         "start": "2026-10-26",
-        "weight": 3,
+        "weight": 2,
         "top": [
           {
             "artist": "Soen",
@@ -298,6 +254,11 @@
             "favorite": false
           }
         ]
+      },
+      {
+        "start": "2026-11-30",
+        "weight": 0,
+        "top": []
       }
     ],
     "branches": [
@@ -821,6 +782,34 @@
           }
         ],
         "created": "2026-11-27",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "The Pineapple Thief",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-11-30",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Los Auténticos Decadentes",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-11-30",
         "end": null,
         "status": "open"
       }
