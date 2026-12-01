@@ -1,18 +1,18 @@
 {
   "version": 9,
-  "generated_at": "2026-11-30T14:00:13Z",
+  "generated_at": "2026-12-01T21:24:56Z",
   "window": {
-    "start": "2026-11-23T14:00:13Z",
-    "end": "2026-11-30T14:00:13Z"
+    "start": "2026-11-24T21:24:56Z",
+    "end": "2026-12-01T21:24:56Z"
   },
   "stats": {
-    "tracks": 49,
-    "artists": 13,
+    "tracks": 38,
+    "artists": 10,
     "merged": 0
   },
   "totals": {
-    "tracks": 709,
-    "artists": 131,
+    "tracks": 711,
+    "artists": 132,
     "merged": 2,
     "since": "2026-10-14"
   },
@@ -67,11 +67,11 @@
   "next_batch": "2026-12-02",
   "graph": {
     "start": "2026-10-19",
-    "today": "2026-11-30",
+    "today": "2026-12-01",
     "weeks": [
       {
         "start": "2026-10-19",
-        "weight": 2,
+        "weight": 3,
         "top": [
           {
             "artist": "Bersuit Vergarabat",
@@ -102,7 +102,7 @@
       },
       {
         "start": "2026-10-26",
-        "weight": 2,
+        "weight": 3,
         "top": [
           {
             "artist": "Soen",
@@ -257,8 +257,19 @@
       },
       {
         "start": "2026-11-30",
-        "weight": 0,
-        "top": []
+        "weight": 1,
+        "top": [
+          {
+            "artist": "A Perfect Circle",
+            "weight": 3,
+            "favorite": true
+          },
+          {
+            "artist": "La Ciencia Simple",
+            "weight": 3,
+            "favorite": false
+          }
+        ]
       }
     ],
     "branches": [
@@ -287,8 +298,8 @@
           }
         ],
         "created": "2026-10-22",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-01",
+        "status": "tried"
       },
       {
         "type": "discovery",
@@ -404,8 +415,8 @@
           }
         ],
         "created": "2026-11-02",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-01",
+        "status": "tried"
       },
       {
         "type": "discovery",
@@ -530,8 +541,8 @@
           }
         ],
         "created": "2026-11-11",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-01",
+        "status": "paused"
       },
       {
         "type": "discovery",
@@ -544,8 +555,8 @@
           }
         ],
         "created": "2026-11-11",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-01",
+        "status": "paused"
       },
       {
         "type": "heirs",
@@ -837,6 +848,24 @@
       }
     ],
     "tried": [
+      {
+        "type": "roots",
+        "slot": "main",
+        "artists": [
+          "The Cure"
+        ],
+        "anchor": "Tokyo Tea Room",
+        "date": "2026-12-01"
+      },
+      {
+        "type": "roots",
+        "slot": "main",
+        "artists": [
+          "King Crimson"
+        ],
+        "anchor": "TOOL",
+        "date": "2026-12-01"
+      },
       {
         "type": "roots",
         "slot": "main",
