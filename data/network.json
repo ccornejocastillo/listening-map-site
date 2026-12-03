@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T21:24:54Z",
+  "generated_at": "2026-12-03T02:38:01Z",
   "nodes": [
     {
       "id": "2CgdffHkvt7WJM5IGuaUa3",
@@ -318,14 +318,6 @@
       "scene": "s7"
     },
     {
-      "id": "7M1FPw29m5FbicYzS2xdpi",
-      "name": "King Crimson",
-      "kind": "rec",
-      "weight": 2,
-      "favorite": false,
-      "scene": "s9"
-    },
-    {
       "id": "2UazAtjfzqBF0Nho2awK4z",
       "name": "Stone Temple Pilots",
       "kind": "rec",
@@ -389,6 +381,21 @@
       "scene": "s1"
     },
     {
+      "id": "7M1FPw29m5FbicYzS2xdpi",
+      "name": "King Crimson",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false,
+      "scene": "s9"
+    },
+    {
+      "id": "5TdXaKb1xnSzfFc0a0SlcW",
+      "name": "Lucid Planet",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false
+    },
+    {
       "id": "6aVjo0xHSiuW5hkasoYSR3",
       "name": "Melvins",
       "kind": "rec",
@@ -426,6 +433,13 @@
       "weight": 1,
       "favorite": false,
       "scene": "s2"
+    },
+    {
+      "id": "4lrBMUSk8PiNnCEZfsmPAk",
+      "name": "The Pineapple Thief",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false
     },
     {
       "id": "4tPyCwWrsvZ8OKYl7QRavL",
@@ -518,6 +532,11 @@
       "kind": "anchor"
     },
     {
+      "source": "2yEwvVSSSUkcLeSTNyHKh8",
+      "target": "5TdXaKb1xnSzfFc0a0SlcW",
+      "kind": "anchor"
+    },
+    {
       "source": "5rLsN2LxYaEPLa1N7I2mPB",
       "target": "3j7kmtxJ0aptdHr9ZCnEkp",
       "kind": "anchor"
@@ -525,6 +544,11 @@
     {
       "source": "4Z8W4fKeB5YxbusRsdQVPb",
       "target": "6liAMWkVf5LH7YR9yfFy1Y",
+      "kind": "anchor"
+    },
+    {
+      "source": "0k17h0D3J5VfsdmQ1iZtE9",
+      "target": "4lrBMUSk8PiNnCEZfsmPAk",
       "kind": "anchor"
     },
     {

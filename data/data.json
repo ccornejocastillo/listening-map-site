@@ -1,51 +1,51 @@
 {
   "version": 9,
-  "generated_at": "2026-12-01T21:24:56Z",
+  "generated_at": "2026-12-03T02:38:03Z",
   "window": {
-    "start": "2026-11-24T21:24:56Z",
-    "end": "2026-12-01T21:24:56Z"
+    "start": "2026-11-26T02:38:03Z",
+    "end": "2026-12-03T02:38:03Z"
   },
   "stats": {
-    "tracks": 38,
-    "artists": 10,
+    "tracks": 40,
+    "artists": 12,
     "merged": 0
   },
   "totals": {
-    "tracks": 711,
-    "artists": 132,
+    "tracks": 728,
+    "artists": 134,
     "merged": 2,
     "since": "2026-10-14"
   },
   "batch": {
-    "id": "2026-11-30",
-    "kind": "monday"
+    "id": "2026-12-02",
+    "kind": "wednesday"
   },
-  "summary": "You spent the last week rotating through expansive rock and alternative styles, with Pink Floyd, Ghost, and Macha Y El Bloque Depresivo leading your listening days. Your rotation also pulled in heavier currents from Gnome and Hesse Kassel, alongside touches of industrial heaviness and trip-hop texture.",
+  "summary": "Over the last few days, your plays centered on Pink Floyd, Hesse Kassel, and The Pineapple Thief, alongside alternative metal.",
   "pending": false,
   "recommendations": [
     {
-      "type": "heirs",
+      "type": "discovery",
       "slot": "main",
-      "anchor": "Pink Floyd",
-      "reason": "Since you have spent time immersed in Pink Floyd's expansive song structures, this band offers a similar journey into melancholic progressive rock with intricate arrangements. The songs build slowly from intimate acoustic spaces into heavy, textured climaxes that will fit right into your current listening habits.",
+      "anchor": "TOOL",
+      "reason": "Building on your heavy rotation of TOOL and Soen, Vulkan offers dynamic progressive metal with complex polyrhythms and cinematic atmosphere.",
       "artists": [
         {
-          "artist": "The Pineapple Thief",
-          "artist_id": "4lrBMUSk8PiNnCEZfsmPAk",
-          "spotify_url": "https://open.spotify.com/artist/4lrBMUSk8PiNnCEZfsmPAk"
+          "artist": "Vulkan",
+          "artist_id": "7hUmeNCy16IbVdufW26t2H",
+          "spotify_url": "https://open.spotify.com/artist/7hUmeNCy16IbVdufW26t2H"
         }
       ]
     },
     {
       "type": "heirs",
       "slot": "optional",
-      "anchor": "TOOL",
-      "reason": "If you want to revisit deep, hypnotic songcraft, Lucid Planet delivers instrumental depth and complex groove dynamics that echo your fascination with rhythm-heavy progressive music.",
+      "anchor": "Soen",
+      "reason": "Beyond their musical kinship to Soen, Riverside excels at building slow-burning emotional tension through expressive synth passages and polished guitar solos.",
       "artists": [
         {
-          "artist": "Lucid Planet",
-          "artist_id": "5TdXaKb1xnSzfFc0a0SlcW",
-          "spotify_url": "https://open.spotify.com/artist/5TdXaKb1xnSzfFc0a0SlcW"
+          "artist": "Riverside",
+          "artist_id": "5yjbUO1Jocui7RKE30zfLT",
+          "spotify_url": "https://open.spotify.com/artist/5yjbUO1Jocui7RKE30zfLT"
         }
       ],
       "second_look": true
@@ -54,24 +54,37 @@
       "type": "roots",
       "slot": "extra",
       "anchor": "Bersuit Vergarabat",
-      "reason": "Stepping outside your heavy metal and progressive rotation, this detour connects directly to the South American rock and tropical energy found in Bersuit Vergarabat. It dives into upbeat, brass-heavy Argentinian alternative rock that relies on infectious ensemble singalongs and carnival rhythms.",
+      "reason": "Connecting to the high-energy Latin rock in your history like Bersuit Vergarabat, La Renga brings heavy blues-based riffs and passionate stadium rock.",
       "artists": [
         {
-          "artist": "Los Auténticos Decadentes",
-          "artist_id": "3HrbmsYpKjWH1lzhad7alj",
-          "spotify_url": "https://open.spotify.com/artist/3HrbmsYpKjWH1lzhad7alj"
+          "artist": "La Renga",
+          "artist_id": "30fEdZPXgWfC4sNttcyB3C",
+          "spotify_url": "https://open.spotify.com/artist/30fEdZPXgWfC4sNttcyB3C"
+        }
+      ]
+    },
+    {
+      "type": "roots",
+      "slot": "extra",
+      "anchor": "Portishead",
+      "reason": "Extending your single spin of Portishead into full-fledged trip-hop, Massive Attack pairs brooding basslines with cinematic electronic production.",
+      "artists": [
+        {
+          "artist": "Massive Attack",
+          "artist_id": "6FXMGgJwohJLUSr5nVlf9X",
+          "spotify_url": "https://open.spotify.com/artist/6FXMGgJwohJLUSr5nVlf9X"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-02",
+  "next_batch": "2026-12-04",
   "graph": {
     "start": "2026-10-19",
-    "today": "2026-12-01",
+    "today": "2026-12-02",
     "weeks": [
       {
         "start": "2026-10-19",
-        "weight": 3,
+        "weight": 2,
         "top": [
           {
             "artist": "Bersuit Vergarabat",
@@ -260,14 +273,29 @@
         "weight": 1,
         "top": [
           {
-            "artist": "A Perfect Circle",
+            "artist": "The Pineapple Thief",
             "weight": 3,
+            "favorite": false
+          },
+          {
+            "artist": "Lucid Planet",
+            "weight": 3,
+            "favorite": false
+          },
+          {
+            "artist": "A Perfect Circle",
+            "weight": 2,
             "favorite": true
           },
           {
             "artist": "La Ciencia Simple",
-            "weight": 3,
+            "weight": 1,
             "favorite": false
+          },
+          {
+            "artist": "Faith No More",
+            "weight": 1,
+            "favorite": true
           }
         ]
       }
@@ -397,7 +425,7 @@
           {
             "name": "Soen",
             "played": true,
-            "last_played": "2026-11-06"
+            "last_played": "2026-12-01"
           }
         ],
         "created": "2026-10-29",
@@ -527,8 +555,8 @@
           }
         ],
         "created": "2026-11-11",
-        "end": null,
-        "status": "second look"
+        "end": "2026-12-02",
+        "status": "paused"
       },
       {
         "type": "roots",
@@ -583,8 +611,8 @@
           }
         ],
         "created": "2026-11-13",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-02",
+        "status": "paused"
       },
       {
         "type": "roots",
@@ -597,8 +625,8 @@
           }
         ],
         "created": "2026-11-13",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-02",
+        "status": "paused"
       },
       {
         "type": "heirs",
@@ -690,13 +718,13 @@
         "artists": [
           {
             "name": "Lucid Planet",
-            "played": false,
-            "last_played": null
+            "played": true,
+            "last_played": "2026-12-02"
           }
         ],
         "created": "2026-11-20",
         "end": null,
-        "status": "second look"
+        "status": "open"
       },
       {
         "type": "discovery",
@@ -738,7 +766,7 @@
         ],
         "created": "2026-11-23",
         "end": null,
-        "status": "open"
+        "status": "second look"
       },
       {
         "type": "roots",
@@ -802,8 +830,8 @@
         "artists": [
           {
             "name": "The Pineapple Thief",
-            "played": false,
-            "last_played": null
+            "played": true,
+            "last_played": "2026-12-02"
           }
         ],
         "created": "2026-11-30",
@@ -821,6 +849,48 @@
           }
         ],
         "created": "2026-11-30",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Vulkan",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-02",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "La Renga",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-02",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Massive Attack",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-02",
         "end": null,
         "status": "open"
       }
