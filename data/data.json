@@ -1,86 +1,72 @@
 {
   "version": 9,
-  "generated_at": "2026-12-03T02:38:03Z",
+  "generated_at": "2026-12-04T04:31:31Z",
   "window": {
-    "start": "2026-11-26T02:38:03Z",
-    "end": "2026-12-03T02:38:03Z"
+    "start": "2026-11-27T04:31:31Z",
+    "end": "2026-12-04T04:31:31Z"
   },
   "stats": {
-    "tracks": 40,
-    "artists": 12,
+    "tracks": 44,
+    "artists": 16,
     "merged": 0
   },
   "totals": {
-    "tracks": 728,
-    "artists": 134,
+    "tracks": 742,
+    "artists": 137,
     "merged": 2,
     "since": "2026-10-14"
   },
   "batch": {
-    "id": "2026-12-02",
-    "kind": "wednesday"
+    "id": "2026-12-04",
+    "kind": "friday"
   },
-  "summary": "Over the last few days, your plays centered on Pink Floyd, Hesse Kassel, and The Pineapple Thief, alongside alternative metal.",
+  "summary": "Your listening over the last week was driven by single-day binges of progressive rock and alt-metal, alongside steady plays of System of a Down and Pearl Jam.",
   "pending": false,
   "recommendations": [
     {
       "type": "discovery",
       "slot": "main",
-      "anchor": "TOOL",
-      "reason": "Building on your heavy rotation of TOOL and Soen, Vulkan offers dynamic progressive metal with complex polyrhythms and cinematic atmosphere.",
+      "anchor": "System Of A Down",
+      "reason": "System Of A Down's explosive dynamics and heavy riffing remain a frequent staple in your rotation. Deftones share that late-90s alternative metal foundation, balancing raw aggressive energy with lush atmospheric tension.",
       "artists": [
         {
-          "artist": "Vulkan",
-          "artist_id": "7hUmeNCy16IbVdufW26t2H",
-          "spotify_url": "https://open.spotify.com/artist/7hUmeNCy16IbVdufW26t2H"
+          "artist": "Deftones",
+          "artist_id": "6Ghvu1VvMGScGpOUJBAHNH",
+          "spotify_url": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH"
+        }
+      ]
+    },
+    {
+      "type": "discovery",
+      "slot": "extra",
+      "anchor": "Men I Trust",
+      "reason": "You have not revisited your dream pop favorites like Men I Trust in recent days. No Vacation offers a similarly relaxed indie pop style with sparkling guitar hooks and gentle melodies.",
+      "artists": [
+        {
+          "artist": "No Vacation",
+          "artist_id": "32zeX1IoVKAGWMyy1isKUq",
+          "spotify_url": "https://open.spotify.com/artist/32zeX1IoVKAGWMyy1isKUq"
         }
       ]
     },
     {
       "type": "heirs",
-      "slot": "optional",
-      "anchor": "Soen",
-      "reason": "Beyond their musical kinship to Soen, Riverside excels at building slow-burning emotional tension through expressive synth passages and polished guitar solos.",
-      "artists": [
-        {
-          "artist": "Riverside",
-          "artist_id": "5yjbUO1Jocui7RKE30zfLT",
-          "spotify_url": "https://open.spotify.com/artist/5yjbUO1Jocui7RKE30zfLT"
-        }
-      ],
-      "second_look": true
-    },
-    {
-      "type": "roots",
       "slot": "extra",
-      "anchor": "Bersuit Vergarabat",
-      "reason": "Connecting to the high-energy Latin rock in your history like Bersuit Vergarabat, La Renga brings heavy blues-based riffs and passionate stadium rock.",
+      "anchor": "Pink Floyd",
+      "reason": "Pink Floyd's long-form, atmospheric compositions paved the way for modern post-rock. Mogwai takes those expansive structural builds and shifts them into heavy, lyric-free dynamic soundscapes.",
       "artists": [
         {
-          "artist": "La Renga",
-          "artist_id": "30fEdZPXgWfC4sNttcyB3C",
-          "spotify_url": "https://open.spotify.com/artist/30fEdZPXgWfC4sNttcyB3C"
-        }
-      ]
-    },
-    {
-      "type": "roots",
-      "slot": "extra",
-      "anchor": "Portishead",
-      "reason": "Extending your single spin of Portishead into full-fledged trip-hop, Massive Attack pairs brooding basslines with cinematic electronic production.",
-      "artists": [
-        {
-          "artist": "Massive Attack",
-          "artist_id": "6FXMGgJwohJLUSr5nVlf9X",
-          "spotify_url": "https://open.spotify.com/artist/6FXMGgJwohJLUSr5nVlf9X"
+          "artist": "Mogwai",
+          "artist_id": "34UhPkLbtFKRq3nmfFgejG",
+          "spotify_url": "https://open.spotify.com/artist/34UhPkLbtFKRq3nmfFgejG"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-04",
+  "next_batch": "2026-12-07",
   "graph": {
     "start": "2026-10-19",
-    "today": "2026-12-02",
+    "today": "2026-12-04",
     "weeks": [
       {
         "start": "2026-10-19",
@@ -274,23 +260,23 @@
         "top": [
           {
             "artist": "The Pineapple Thief",
-            "weight": 3,
+            "weight": 2,
+            "favorite": false
+          },
+          {
+            "artist": "Vulkan",
+            "weight": 2,
             "favorite": false
           },
           {
             "artist": "Lucid Planet",
-            "weight": 3,
+            "weight": 2,
             "favorite": false
           },
           {
             "artist": "A Perfect Circle",
-            "weight": 2,
-            "favorite": true
-          },
-          {
-            "artist": "La Ciencia Simple",
             "weight": 1,
-            "favorite": false
+            "favorite": true
           },
           {
             "artist": "Faith No More",
@@ -425,7 +411,7 @@
           {
             "name": "Soen",
             "played": true,
-            "last_played": "2026-12-01"
+            "last_played": "2026-12-03"
           }
         ],
         "created": "2026-10-29",
@@ -457,8 +443,8 @@
           }
         ],
         "created": "2026-11-04",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-04",
+        "status": "tried"
       },
       {
         "type": "heirs",
@@ -471,8 +457,8 @@
           }
         ],
         "created": "2026-11-04",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-04",
+        "status": "tried"
       },
       {
         "type": "heirs",
@@ -653,8 +639,8 @@
           }
         ],
         "created": "2026-11-16",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-04",
+        "status": "paused"
       },
       {
         "type": "discovery",
@@ -760,13 +746,13 @@
         "artists": [
           {
             "name": "Riverside",
-            "played": false,
-            "last_played": null
+            "played": true,
+            "last_played": "2026-12-03"
           }
         ],
         "created": "2026-11-23",
         "end": null,
-        "status": "second look"
+        "status": "open"
       },
       {
         "type": "roots",
@@ -858,8 +844,8 @@
         "artists": [
           {
             "name": "Vulkan",
-            "played": false,
-            "last_played": null
+            "played": true,
+            "last_played": "2026-12-03"
           }
         ],
         "created": "2026-12-02",
@@ -886,11 +872,53 @@
         "artists": [
           {
             "name": "Massive Attack",
+            "played": true,
+            "last_played": "2026-12-03"
+          }
+        ],
+        "created": "2026-12-02",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Deftones",
             "played": false,
             "last_played": null
           }
         ],
-        "created": "2026-12-02",
+        "created": "2026-12-04",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "No Vacation",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-04",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Mogwai",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-04",
         "end": null,
         "status": "open"
       }
@@ -918,6 +946,24 @@
       }
     ],
     "tried": [
+      {
+        "type": "discovery",
+        "slot": "main",
+        "artists": [
+          "Beach House"
+        ],
+        "anchor": "Men I Trust",
+        "date": "2026-12-04"
+      },
+      {
+        "type": "heirs",
+        "slot": "extra",
+        "artists": [
+          "Karnivool"
+        ],
+        "anchor": "TOOL",
+        "date": "2026-12-04"
+      },
       {
         "type": "roots",
         "slot": "main",
@@ -953,25 +999,6 @@
         ],
         "anchor": "Alice In Chains",
         "date": "2026-11-23"
-      },
-      {
-        "type": "path",
-        "slot": "extra",
-        "artists": [
-          "Mudhoney",
-          "Dinosaur Jr."
-        ],
-        "anchor": "Pearl Jam",
-        "date": "2026-11-19"
-      },
-      {
-        "type": "roots",
-        "slot": "main",
-        "artists": [
-          "Cocteau Twins"
-        ],
-        "anchor": "Tokyo Tea Room",
-        "date": "2026-11-17"
       }
     ]
   }
