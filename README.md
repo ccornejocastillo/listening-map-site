@@ -33,7 +33,7 @@ The schema of `data/data.json` is documented in the backend's `docs/design.md` (
 
 | Section | Keys it reads |
 | --- | --- |
-| Header: dates and the three numbers (totals big, last 7 days below) | `window`, `totals`, `stats` |
+| Header: dates, title and the one-line pitch (no numbers since data.json v10) | `window`, `totals`, `stats` |
 | This week | `summary` |
 | Last 7 weeks (branch graph) | `graph` |
 | Your recommendation, and "Also in this playlist" for the extras | `recommendations` (`slot` `main`/`optional` as cards, `extra` as the list, each with a compact player) |
