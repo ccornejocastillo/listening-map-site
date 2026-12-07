@@ -1,93 +1,76 @@
 {
   "version": 10,
-  "generated_at": "2026-12-06T12:07:07Z",
+  "generated_at": "2026-12-07T13:45:14Z",
   "window": {
-    "start": "2026-11-29T12:07:07Z",
-    "end": "2026-12-06T12:07:07Z"
+    "start": "2026-11-30T13:45:14Z",
+    "end": "2026-12-07T13:45:14Z"
   },
   "batch": {
-    "id": "2026-12-04",
-    "kind": "friday"
+    "id": "2026-12-07",
+    "kind": "monday"
   },
-  "summary": "Your listening over the last week was driven by single-day binges of progressive rock and alt-metal, alongside steady plays of System of a Down and Pearl Jam.",
+  "summary": "Your recent listening focused heavily on modern progressive rock and heavy alternative grooves, balancing atmosphere with precise instrumentation. You also kept space for reflective dream pop and Latin hip-hop, showing a steady connection across heavy riffs and lighter melodic textures.",
   "pending": false,
   "recommendations": [
     {
-      "type": "discovery",
+      "type": "heirs",
       "slot": "main",
-      "anchor": "System Of A Down",
-      "reason": "System Of A Down's explosive dynamics and heavy riffing remain a frequent staple in your rotation. Deftones share that late-90s alternative metal foundation, balancing raw aggressive energy with lush atmospheric tension.",
+      "anchor": "TOOL",
+      "reason": "If you want heavy progressive rock that relies on deep dynamic builds and expressive vocals, Klone expands on the immersive textures you enjoy in TOOL. Their songs shift naturally between melodic restraint and crushing climaxes.",
       "artists": [
         {
-          "artist": "Deftones",
-          "artist_id": "6Ghvu1VvMGScGpOUJBAHNH",
-          "spotify_url": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH"
+          "artist": "Klone",
+          "artist_id": "0J2gE1fVwnMhsh0OxUpUPT",
+          "spotify_url": "https://open.spotify.com/artist/0J2gE1fVwnMhsh0OxUpUPT"
         }
       ]
     },
     {
-      "type": "discovery",
-      "slot": "extra",
-      "anchor": "Men I Trust",
-      "reason": "You have not revisited your dream pop favorites like Men I Trust in recent days. No Vacation offers a similarly relaxed indie pop style with sparkling guitar hooks and gentle melodies.",
+      "type": "roots",
+      "slot": "optional",
+      "anchor": "Ke Personajes",
+      "reason": "Beyond their signature uptempo cumbia hits, Ráfaga features intricate acoustic guitar introductions and horn hooks that highlight their musicianship. Listening through their album tracks reveals how their rhythmic foundation bridges classic tropical styles with modern showmanship.",
       "artists": [
         {
-          "artist": "No Vacation",
-          "artist_id": "32zeX1IoVKAGWMyy1isKUq",
-          "spotify_url": "https://open.spotify.com/artist/32zeX1IoVKAGWMyy1isKUq"
+          "artist": "Rafaga",
+          "artist_id": "0CBKUzrf6yGdTgxAQbUUHS",
+          "spotify_url": "https://open.spotify.com/artist/0CBKUzrf6yGdTgxAQbUUHS"
         }
-      ]
+      ],
+      "second_look": true
     },
     {
       "type": "heirs",
       "slot": "extra",
-      "anchor": "Pink Floyd",
-      "reason": "Pink Floyd's long-form, atmospheric compositions paved the way for modern post-rock. Mogwai takes those expansive structural builds and shifts them into heavy, lyric-free dynamic soundscapes.",
+      "anchor": "Alice In Chains",
+      "reason": "Drawing directly from nineties alternative rock, Silverchair channels the weight and vocal intensity of Alice In Chains. Their early work highlights raw distortion, while later releases bring polished orchestration to heavy grunge songcraft.",
       "artists": [
         {
-          "artist": "Mogwai",
-          "artist_id": "34UhPkLbtFKRq3nmfFgejG",
-          "spotify_url": "https://open.spotify.com/artist/34UhPkLbtFKRq3nmfFgejG"
+          "artist": "Silverchair",
+          "artist_id": "4iudEcmuPlYNdbP3e1bdn1",
+          "spotify_url": "https://open.spotify.com/artist/4iudEcmuPlYNdbP3e1bdn1"
+        }
+      ]
+    },
+    {
+      "type": "roots",
+      "slot": "extra",
+      "anchor": "Macha Y El Bloque Depresivo",
+      "reason": "Chavela Vargas captures the raw emotional weight and acoustic intimacy that fuels Macha Y El Bloque Depresivo. Stepping entirely into classic ranchera and bolero, her unvarnished vocal delivery strips Latin balladry down to its barest form.",
+      "artists": [
+        {
+          "artist": "Chavela Vargas",
+          "artist_id": "0WC6O2ZzUcDYvcmt2mGh8c",
+          "spotify_url": "https://open.spotify.com/artist/0WC6O2ZzUcDYvcmt2mGh8c"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-07",
+  "next_batch": "2026-12-09",
   "graph": {
-    "start": "2026-10-19",
-    "today": "2026-12-06",
+    "start": "2026-10-26",
+    "today": "2026-12-07",
     "weeks": [
-      {
-        "start": "2026-10-19",
-        "weight": 3,
-        "top": [
-          {
-            "artist": "Bersuit Vergarabat",
-            "weight": 2,
-            "favorite": true
-          },
-          {
-            "artist": "Como Asesinar a Felipes",
-            "weight": 1,
-            "favorite": true
-          },
-          {
-            "artist": "Fazerdaze",
-            "weight": 1,
-            "favorite": false
-          },
-          {
-            "artist": "Pearl Jam",
-            "weight": 1,
-            "favorite": true
-          },
-          {
-            "artist": "Tame Impala",
-            "weight": 1,
-            "favorite": true
-          }
-        ]
-      },
       {
         "start": "2026-10-26",
         "weight": 3,
@@ -253,26 +236,31 @@
             "favorite": false
           },
           {
+            "artist": "TOOL",
+            "weight": 2,
+            "favorite": true
+          },
+          {
             "artist": "Vulkan",
             "weight": 2,
             "favorite": false
           },
           {
             "artist": "Lucid Planet",
-            "weight": 2,
+            "weight": 1,
             "favorite": false
           },
           {
-            "artist": "A Perfect Circle",
-            "weight": 1,
-            "favorite": true
-          },
-          {
-            "artist": "Faith No More",
+            "artist": "Como Asesinar a Felipes",
             "weight": 1,
             "favorite": true
           }
         ]
+      },
+      {
+        "start": "2026-12-07",
+        "weight": 0,
+        "top": []
       }
     ],
     "branches": [
@@ -400,7 +388,7 @@
           {
             "name": "Soen",
             "played": true,
-            "last_played": "2026-12-03"
+            "last_played": "2026-12-06"
           }
         ],
         "created": "2026-10-29",
@@ -460,8 +448,8 @@
           }
         ],
         "created": "2026-11-06",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-07",
+        "status": "tried"
       },
       {
         "type": "discovery",
@@ -474,8 +462,8 @@
           }
         ],
         "created": "2026-11-06",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-07",
+        "status": "tried"
       },
       {
         "type": "roots",
@@ -488,8 +476,8 @@
           }
         ],
         "created": "2026-11-09",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-07",
+        "status": "tried"
       },
       {
         "type": "discovery",
@@ -670,8 +658,8 @@
           }
         ],
         "created": "2026-11-18",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-07",
+        "status": "paused"
       },
       {
         "type": "roots",
@@ -684,8 +672,8 @@
           }
         ],
         "created": "2026-11-18",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-07",
+        "status": "paused"
       },
       {
         "type": "heirs",
@@ -910,6 +898,48 @@
         "created": "2026-12-04",
         "end": null,
         "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Klone",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-07",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Silverchair",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-07",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Chavela Vargas",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-07",
+        "end": null,
+        "status": "open"
       }
     ]
   },
@@ -936,6 +966,33 @@
     ],
     "tried": [
       {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          "Katatonia"
+        ],
+        "anchor": "Soen",
+        "date": "2026-12-07"
+      },
+      {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          "Yumi Zouma"
+        ],
+        "anchor": "Men I Trust",
+        "date": "2026-12-07"
+      },
+      {
+        "type": "roots",
+        "slot": "main",
+        "artists": [
+          "Porcupine Tree"
+        ],
+        "anchor": "Soen",
+        "date": "2026-12-07"
+      },
+      {
         "type": "discovery",
         "slot": "main",
         "artists": [
@@ -961,33 +1018,6 @@
         ],
         "anchor": "Tokyo Tea Room",
         "date": "2026-12-01"
-      },
-      {
-        "type": "roots",
-        "slot": "main",
-        "artists": [
-          "King Crimson"
-        ],
-        "anchor": "TOOL",
-        "date": "2026-12-01"
-      },
-      {
-        "type": "roots",
-        "slot": "main",
-        "artists": [
-          "Black Sabbath"
-        ],
-        "anchor": "Melvins",
-        "date": "2026-11-25"
-      },
-      {
-        "type": "roots",
-        "slot": "main",
-        "artists": [
-          "Melvins"
-        ],
-        "anchor": "Alice In Chains",
-        "date": "2026-11-23"
       }
     ]
   }

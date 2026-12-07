@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T12:07:07Z",
+  "generated_at": "2026-12-07T13:45:12Z",
   "nodes": [
     {
       "id": "2CgdffHkvt7WJM5IGuaUa3",
@@ -19,6 +19,14 @@
       "scene": "s3"
     },
     {
+      "id": "2yEwvVSSSUkcLeSTNyHKh8",
+      "name": "TOOL",
+      "kind": "yours",
+      "weight": 3,
+      "favorite": true,
+      "scene": "s1"
+    },
+    {
       "id": "2ziB7fzrXBoh1HUPS6sVFn",
       "name": "Audioslave",
       "kind": "yours",
@@ -35,11 +43,20 @@
       "scene": "s10"
     },
     {
+      "id": "17WostYl0Ep0nyJmA0m2ds",
+      "name": "Como Asesinar a Felipes",
+      "kind": "yours",
+      "weight": 2,
+      "favorite": true,
+      "scene": "s7"
+    },
+    {
       "id": "3zdrl0FdJvv4MC97zk8Qmo",
       "name": "Cámara Chilena de la Destrucción",
       "kind": "yours",
       "weight": 2,
-      "favorite": false
+      "favorite": false,
+      "scene": "s11"
     },
     {
       "id": "1Qp56T7n950O3EGMsSl81D",
@@ -54,7 +71,8 @@
       "name": "Hesse Kassel",
       "kind": "yours",
       "weight": 2,
-      "favorite": false
+      "favorite": false,
+      "scene": "s11"
     },
     {
       "id": "06Q5VlSAku57lFzyME3HrM",
@@ -89,19 +107,12 @@
       "scene": "s10"
     },
     {
-      "id": "2yEwvVSSSUkcLeSTNyHKh8",
-      "name": "TOOL",
-      "kind": "yours",
-      "weight": 2,
-      "favorite": true,
-      "scene": "s1"
-    },
-    {
       "id": "6uNoywBI6pGJedmCrlM7Eo",
       "name": "teodioteodio",
       "kind": "yours",
       "weight": 2,
-      "favorite": false
+      "favorite": false,
+      "scene": "s11"
     },
     {
       "id": "4DFhHyjvGYa9wxdHUjtDkc",
@@ -134,14 +145,6 @@
       "weight": 1,
       "favorite": true,
       "scene": "s3"
-    },
-    {
-      "id": "17WostYl0Ep0nyJmA0m2ds",
-      "name": "Como Asesinar a Felipes",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": true,
-      "scene": "s7"
     },
     {
       "id": "3OggS6Lzuzojyvd8t8ZAat",
@@ -400,14 +403,16 @@
       "name": "Lucid Planet",
       "kind": "rec",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s1"
     },
     {
       "id": "6FXMGgJwohJLUSr5nVlf9X",
       "name": "Massive Attack",
       "kind": "rec",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s9"
     },
     {
       "id": "6aVjo0xHSiuW5hkasoYSR3",
@@ -430,7 +435,8 @@
       "name": "Portishead",
       "kind": "rec",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s9"
     },
     {
       "id": "1l2cyuwystFDLEnXr254a1",
@@ -445,7 +451,8 @@
       "name": "Riverside",
       "kind": "rec",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s9"
     },
     {
       "id": "7bu3H8JO7d0UbMoVzbo70s",
@@ -460,14 +467,16 @@
       "name": "The Pineapple Thief",
       "kind": "rec",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s9"
     },
     {
       "id": "7hUmeNCy16IbVdufW26t2H",
       "name": "Vulkan",
       "kind": "rec",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s1"
     },
     {
       "id": "4tPyCwWrsvZ8OKYl7QRavL",
@@ -608,6 +617,12 @@
     },
     {
       "source": "17WostYl0Ep0nyJmA0m2ds",
+      "target": "1w5Kfo2jwwIPruYS2UWh56",
+      "kind": "together",
+      "weight": 1
+    },
+    {
+      "source": "17WostYl0Ep0nyJmA0m2ds",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "together",
       "weight": 2
@@ -622,7 +637,7 @@
       "source": "17WostYl0Ep0nyJmA0m2ds",
       "target": "5INjqkS1o8h1imAzPqGZBb",
       "kind": "together",
-      "weight": 1
+      "weight": 2
     },
     {
       "source": "17WostYl0Ep0nyJmA0m2ds",
@@ -635,6 +650,12 @@
       "target": "5xUf6j4upBrXZPg6AI4MRK",
       "kind": "together",
       "weight": 2
+    },
+    {
+      "source": "17WostYl0Ep0nyJmA0m2ds",
+      "target": "6MxyNXnnmwQwdW2PD0gXYO",
+      "kind": "together",
+      "weight": 1
     },
     {
       "source": "1w5Kfo2jwwIPruYS2UWh56",
@@ -656,6 +677,12 @@
     },
     {
       "source": "1w5Kfo2jwwIPruYS2UWh56",
+      "target": "6GbCJZrI318Ybm8mY36Of5",
+      "kind": "together",
+      "weight": 1
+    },
+    {
+      "source": "1w5Kfo2jwwIPruYS2UWh56",
       "target": "6MxyNXnnmwQwdW2PD0gXYO",
       "kind": "together",
       "weight": 2
@@ -664,7 +691,7 @@
       "source": "2yEwvVSSSUkcLeSTNyHKh8",
       "target": "3zmfs9cQwzJl575W1ZYXeT",
       "kind": "together",
-      "weight": 1
+      "weight": 2
     },
     {
       "source": "2yEwvVSSSUkcLeSTNyHKh8",
@@ -685,6 +712,18 @@
       "weight": 2
     },
     {
+      "source": "2yEwvVSSSUkcLeSTNyHKh8",
+      "target": "6XyY86QOPPrYVGvF9ch6wz",
+      "kind": "together",
+      "weight": 1
+    },
+    {
+      "source": "3zmfs9cQwzJl575W1ZYXeT",
+      "target": "5INjqkS1o8h1imAzPqGZBb",
+      "kind": "together",
+      "weight": 1
+    },
+    {
       "source": "3zmfs9cQwzJl575W1ZYXeT",
       "target": "5eAWCfyUhZtHHtBdNk56l1",
       "kind": "together",
@@ -693,6 +732,12 @@
     {
       "source": "3zmfs9cQwzJl575W1ZYXeT",
       "target": "5xUf6j4upBrXZPg6AI4MRK",
+      "kind": "together",
+      "weight": 1
+    },
+    {
+      "source": "3zmfs9cQwzJl575W1ZYXeT",
+      "target": "6MxyNXnnmwQwdW2PD0gXYO",
       "kind": "together",
       "weight": 1
     },
@@ -715,6 +760,12 @@
       "weight": 1
     },
     {
+      "source": "5INjqkS1o8h1imAzPqGZBb",
+      "target": "6MxyNXnnmwQwdW2PD0gXYO",
+      "kind": "together",
+      "weight": 1
+    },
+    {
       "source": "5eAWCfyUhZtHHtBdNk56l1",
       "target": "5xUf6j4upBrXZPg6AI4MRK",
       "kind": "together",
@@ -730,6 +781,24 @@
       "source": "5xUf6j4upBrXZPg6AI4MRK",
       "target": "6MxyNXnnmwQwdW2PD0gXYO",
       "kind": "together",
+      "weight": 1
+    },
+    {
+      "source": "6MxyNXnnmwQwdW2PD0gXYO",
+      "target": "6XyY86QOPPrYVGvF9ch6wz",
+      "kind": "together",
+      "weight": 1
+    },
+    {
+      "source": "4DFhHyjvGYa9wxdHUjtDkc",
+      "target": "64tNsm6TnZe2zpcMVMOoHL",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "4DFhHyjvGYa9wxdHUjtDkc",
+      "target": "2ziB7fzrXBoh1HUPS6sVFn",
+      "kind": "similar",
       "weight": 1
     },
     {
@@ -821,6 +890,12 @@
       "target": "0iHb0mCbqZTYeb4y9Pirrd",
       "kind": "similar",
       "weight": 2
+    },
+    {
+      "source": "4DWX7u8BV0vZIQSpJQQDWU",
+      "target": "2ziB7fzrXBoh1HUPS6sVFn",
+      "kind": "similar",
+      "weight": 1
     },
     {
       "source": "4DWX7u8BV0vZIQSpJQQDWU",
@@ -1124,6 +1199,12 @@
     },
     {
       "source": "6XyY86QOPPrYVGvF9ch6wz",
+      "target": "2ziB7fzrXBoh1HUPS6sVFn",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "6XyY86QOPPrYVGvF9ch6wz",
       "target": "5eAWCfyUhZtHHtBdNk56l1",
       "kind": "similar",
       "weight": 1
@@ -1249,6 +1330,12 @@
       "weight": 1
     },
     {
+      "source": "4Z8W4fKeB5YxbusRsdQVPb",
+      "target": "6liAMWkVf5LH7YR9yfFy1Y",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
       "source": "1l2cyuwystFDLEnXr254a1",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "similar",
@@ -1315,26 +1402,8 @@
       "weight": 2
     },
     {
-      "source": "4DFhHyjvGYa9wxdHUjtDkc",
-      "target": "64tNsm6TnZe2zpcMVMOoHL",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
-      "source": "4DFhHyjvGYa9wxdHUjtDkc",
-      "target": "2ziB7fzrXBoh1HUPS6sVFn",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
       "source": "64tNsm6TnZe2zpcMVMOoHL",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
-      "source": "4DWX7u8BV0vZIQSpJQQDWU",
-      "target": "2ziB7fzrXBoh1HUPS6sVFn",
       "kind": "similar",
       "weight": 1
     },
@@ -1343,6 +1412,12 @@
       "target": "7bu3H8JO7d0UbMoVzbo70s",
       "kind": "similar",
       "weight": 1
+    },
+    {
+      "source": "3j7kmtxJ0aptdHr9ZCnEkp",
+      "target": "5rLsN2LxYaEPLa1N7I2mPB",
+      "kind": "similar",
+      "weight": 2
     },
     {
       "source": "5M52tdBnJaKSvOpJGz8mfZ",
@@ -1357,8 +1432,14 @@
       "weight": 1
     },
     {
-      "source": "6XyY86QOPPrYVGvF9ch6wz",
-      "target": "2ziB7fzrXBoh1HUPS6sVFn",
+      "source": "6GbCJZrI318Ybm8mY36Of5",
+      "target": "5eAWCfyUhZtHHtBdNk56l1",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "6CLbqb5cObaXRBi4qvcKmO",
+      "target": "6aVjo0xHSiuW5hkasoYSR3",
       "kind": "similar",
       "weight": 1
     },
@@ -1371,6 +1452,54 @@
     {
       "source": "3RTAXX6KGdljBsOIupyZgT",
       "target": "7bu3H8JO7d0UbMoVzbo70s",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5TdXaKb1xnSzfFc0a0SlcW",
+      "target": "4DFhHyjvGYa9wxdHUjtDkc",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "5TdXaKb1xnSzfFc0a0SlcW",
+      "target": "6rX8AFY10dsJkJsv23Z9Um",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5TdXaKb1xnSzfFc0a0SlcW",
+      "target": "1l2cyuwystFDLEnXr254a1",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5TdXaKb1xnSzfFc0a0SlcW",
+      "target": "38uWD5h115pdz278q4rwZW",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5TdXaKb1xnSzfFc0a0SlcW",
+      "target": "2yEwvVSSSUkcLeSTNyHKh8",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "6FXMGgJwohJLUSr5nVlf9X",
+      "target": "6liAMWkVf5LH7YR9yfFy1Y",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "6FXMGgJwohJLUSr5nVlf9X",
+      "target": "4Z8W4fKeB5YxbusRsdQVPb",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "4oJP24bXA2fbdVmNGNmCtt",
+      "target": "5eAWCfyUhZtHHtBdNk56l1",
       "kind": "similar",
       "weight": 1
     },
@@ -1388,12 +1517,6 @@
     },
     {
       "source": "4Z8W4fKeB5YxbusRsdQVPb",
-      "target": "6liAMWkVf5LH7YR9yfFy1Y",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
-      "source": "4Z8W4fKeB5YxbusRsdQVPb",
       "target": "7bu3H8JO7d0UbMoVzbo70s",
       "kind": "similar",
       "weight": 1
@@ -1405,6 +1528,42 @@
       "weight": 1
     },
     {
+      "source": "5yjbUO1Jocui7RKE30zfLT",
+      "target": "4DFhHyjvGYa9wxdHUjtDkc",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5yjbUO1Jocui7RKE30zfLT",
+      "target": "6rX8AFY10dsJkJsv23Z9Um",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5yjbUO1Jocui7RKE30zfLT",
+      "target": "2CWWgbxApjbyByxBBCvGTm",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5yjbUO1Jocui7RKE30zfLT",
+      "target": "0k17h0D3J5VfsdmQ1iZtE9",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5yjbUO1Jocui7RKE30zfLT",
+      "target": "5NXHXK6hOCotCF8lvGM1I0",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "5yjbUO1Jocui7RKE30zfLT",
+      "target": "38uWD5h115pdz278q4rwZW",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
       "source": "5INjqkS1o8h1imAzPqGZBb",
       "target": "3zmfs9cQwzJl575W1ZYXeT",
       "kind": "similar",
@@ -1413,6 +1572,66 @@
     {
       "source": "5INjqkS1o8h1imAzPqGZBb",
       "target": "3lzTKwFsOqxtp5cLJ2qbSD",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "4lrBMUSk8PiNnCEZfsmPAk",
+      "target": "5NXHXK6hOCotCF8lvGM1I0",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "4lrBMUSk8PiNnCEZfsmPAk",
+      "target": "4Z8W4fKeB5YxbusRsdQVPb",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "4lrBMUSk8PiNnCEZfsmPAk",
+      "target": "5yjbUO1Jocui7RKE30zfLT",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "4lrBMUSk8PiNnCEZfsmPAk",
+      "target": "38uWD5h115pdz278q4rwZW",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "7hUmeNCy16IbVdufW26t2H",
+      "target": "6rX8AFY10dsJkJsv23Z9Um",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "7hUmeNCy16IbVdufW26t2H",
+      "target": "5NXHXK6hOCotCF8lvGM1I0",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "7hUmeNCy16IbVdufW26t2H",
+      "target": "1l2cyuwystFDLEnXr254a1",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "7hUmeNCy16IbVdufW26t2H",
+      "target": "5yjbUO1Jocui7RKE30zfLT",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "7hUmeNCy16IbVdufW26t2H",
+      "target": "38uWD5h115pdz278q4rwZW",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "7hUmeNCy16IbVdufW26t2H",
+      "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "similar",
       "weight": 1
     },
@@ -1431,12 +1650,6 @@
     {
       "source": "5H88ECGf9hb6CqElLAKgld",
       "target": "6uNoywBI6pGJedmCrlM7Eo",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "3j7kmtxJ0aptdHr9ZCnEkp",
-      "target": "5rLsN2LxYaEPLa1N7I2mPB",
       "kind": "similar",
       "weight": 2
     },
@@ -1490,26 +1703,18 @@
     },
     {
       "id": "s9",
-      "name": "art & prog rock"
+      "name": "prog & art rock"
     },
     {
       "id": "s10",
       "name": "nu & rap metal"
+    },
+    {
+      "id": "s11",
+      "name": "screamo & math rock"
     }
   ],
   "weeks": [
-    {
-      "start": "2026-10-26",
-      "in_scene": 0.74,
-      "spread": 0.68,
-      "one_scene": 0.67,
-      "shares": {
-        "s1": 0.27,
-        "s2": 0.01,
-        "s3": 0.05,
-        "s4": 0.4
-      }
-    },
     {
       "start": "2026-11-02",
       "in_scene": 0.71,
@@ -1555,6 +1760,20 @@
         "s5": 0.18,
         "s7": 0.06,
         "s9": 0.2
+      }
+    },
+    {
+      "start": "2026-11-30",
+      "in_scene": 0.91,
+      "spread": 0.64,
+      "one_scene": 0.0,
+      "shares": {
+        "s1": 0.43,
+        "s10": 0.08,
+        "s2": 0.08,
+        "s3": 0.06,
+        "s7": 0.08,
+        "s9": 0.19
       }
     }
   ]
