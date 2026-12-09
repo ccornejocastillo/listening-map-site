@@ -1,75 +1,61 @@
 {
   "version": 10,
-  "generated_at": "2026-12-08T14:37:06Z",
+  "generated_at": "2026-12-09T16:57:05Z",
   "window": {
-    "start": "2026-12-01T14:37:06Z",
-    "end": "2026-12-08T14:37:06Z"
+    "start": "2026-12-02T16:57:05Z",
+    "end": "2026-12-09T16:57:05Z"
   },
   "batch": {
-    "id": "2026-12-07",
-    "kind": "monday"
+    "id": "2026-12-09",
+    "kind": "wednesday"
   },
-  "summary": "Your recent listening focused heavily on modern progressive rock and heavy alternative grooves, balancing atmosphere with precise instrumentation. You also kept space for reflective dream pop and Latin hip-hop, showing a steady connection across heavy riffs and lighter melodic textures.",
+  "summary": "Your recent listening focused heavily on heavy progressive rock, atmospheric metal, and jazz-influenced alternative rhythms.",
   "pending": false,
   "recommendations": [
     {
-      "type": "heirs",
+      "type": "roots",
       "slot": "main",
-      "anchor": "TOOL",
-      "reason": "If you want heavy progressive rock that relies on deep dynamic builds and expressive vocals, Klone expands on the immersive textures you enjoy in TOOL. Their songs shift naturally between melodic restraint and crushing climaxes.",
+      "anchor": "Pink Floyd",
+      "reason": "Your recent time with classic progressive rock points toward the melodic, atmospheric side of the genre. Camel built expansive instrumental landscapes and soaring guitar passages that bridged early space rock and symphonic prog.",
       "artists": [
         {
-          "artist": "Klone",
-          "artist_id": "0J2gE1fVwnMhsh0OxUpUPT",
-          "spotify_url": "https://open.spotify.com/artist/0J2gE1fVwnMhsh0OxUpUPT"
-        }
-      ]
-    },
-    {
-      "type": "roots",
-      "slot": "optional",
-      "anchor": "Ke Personajes",
-      "reason": "Beyond their signature uptempo cumbia hits, Ráfaga features intricate acoustic guitar introductions and horn hooks that highlight their musicianship. Listening through their album tracks reveals how their rhythmic foundation bridges classic tropical styles with modern showmanship.",
-      "artists": [
-        {
-          "artist": "Rafaga",
-          "artist_id": "0CBKUzrf6yGdTgxAQbUUHS",
-          "spotify_url": "https://open.spotify.com/artist/0CBKUzrf6yGdTgxAQbUUHS"
-        }
-      ],
-      "second_look": true
-    },
-    {
-      "type": "heirs",
-      "slot": "extra",
-      "anchor": "Alice In Chains",
-      "reason": "Drawing directly from nineties alternative rock, Silverchair channels the weight and vocal intensity of Alice In Chains. Their early work highlights raw distortion, while later releases bring polished orchestration to heavy grunge songcraft.",
-      "artists": [
-        {
-          "artist": "Silverchair",
-          "artist_id": "4iudEcmuPlYNdbP3e1bdn1",
-          "spotify_url": "https://open.spotify.com/artist/4iudEcmuPlYNdbP3e1bdn1"
+          "artist": "Camel",
+          "artist_id": "3Uz6jx81OY2J5K8Z4wmy2P",
+          "spotify_url": "https://open.spotify.com/artist/3Uz6jx81OY2J5K8Z4wmy2P"
         }
       ]
     },
     {
       "type": "roots",
       "slot": "extra",
-      "anchor": "Macha Y El Bloque Depresivo",
-      "reason": "Chavela Vargas captures the raw emotional weight and acoustic intimacy that fuels Macha Y El Bloque Depresivo. Stepping entirely into classic ranchera and bolero, her unvarnished vocal delivery strips Latin balladry down to its barest form.",
+      "anchor": "Men I Trust",
+      "reason": "Stepping away from heavy riffing into softer textures, Broadcast laid the blueprint for modern dream pop. Their blend of vintage synthesizers, haunting vocals, and warm production sits right alongside your quieter favorites.",
       "artists": [
         {
-          "artist": "Chavela Vargas",
-          "artist_id": "0WC6O2ZzUcDYvcmt2mGh8c",
-          "spotify_url": "https://open.spotify.com/artist/0WC6O2ZzUcDYvcmt2mGh8c"
+          "artist": "Broadcast",
+          "artist_id": "0WtTGUjbur1R1cNzBvbsMU",
+          "spotify_url": "https://open.spotify.com/artist/0WtTGUjbur1R1cNzBvbsMU"
+        }
+      ]
+    },
+    {
+      "type": "discovery",
+      "slot": "extra",
+      "anchor": "Bersuit Vergarabat",
+      "reason": "Moving completely outside your usual genres into international ska and mestizo rock, Mano Negra shares the theatrical energy, brass-tinged bounce, and irreverent spirit of your Latin alternative favorites.",
+      "artists": [
+        {
+          "artist": "Mano Negra",
+          "artist_id": "6jq7GptAwkoFiunDhZYqQ2",
+          "spotify_url": "https://open.spotify.com/artist/6jq7GptAwkoFiunDhZYqQ2"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-09",
+  "next_batch": "2026-12-11",
   "graph": {
     "start": "2026-10-26",
-    "today": "2026-12-08",
+    "today": "2026-12-09",
     "weeks": [
       {
         "start": "2026-10-26",
@@ -938,6 +924,48 @@
           }
         ],
         "created": "2026-12-07",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Camel",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-09",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Broadcast",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-09",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Mano Negra",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-09",
         "end": null,
         "status": "open"
       }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T14:37:05Z",
+  "generated_at": "2026-12-09T16:57:03Z",
   "nodes": [
     {
       "id": "2CgdffHkvt7WJM5IGuaUa3",
@@ -51,14 +51,6 @@
       "scene": "s7"
     },
     {
-      "id": "3zdrl0FdJvv4MC97zk8Qmo",
-      "name": "Cámara Chilena de la Destrucción",
-      "kind": "yours",
-      "weight": 2,
-      "favorite": false,
-      "scene": "s11"
-    },
-    {
       "id": "1Qp56T7n950O3EGMsSl81D",
       "name": "Ghost",
       "kind": "yours",
@@ -81,6 +73,14 @@
       "weight": 2,
       "favorite": false,
       "scene": "s6"
+    },
+    {
+      "id": "6XyY86QOPPrYVGvF9ch6wz",
+      "name": "Linkin Park",
+      "kind": "yours",
+      "weight": 2,
+      "favorite": true,
+      "scene": "s10"
     },
     {
       "id": "1pdmhuBAqiOFaFuXRvLoyy",
@@ -217,14 +217,6 @@
       "scene": "s7"
     },
     {
-      "id": "6XyY86QOPPrYVGvF9ch6wz",
-      "name": "Linkin Park",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": true,
-      "scene": "s10"
-    },
-    {
       "id": "3RTAXX6KGdljBsOIupyZgT",
       "name": "Los Bunkers",
       "kind": "yours",
@@ -323,7 +315,7 @@
       "id": "65dGLGjkw3UbddUg2GKQoZ",
       "name": "BADBADNOTGOOD",
       "kind": "rec",
-      "weight": 2,
+      "weight": 3,
       "favorite": false,
       "scene": "s7"
     },
@@ -1638,12 +1630,6 @@
     {
       "source": "3OggS6Lzuzojyvd8t8ZAat",
       "target": "2CgdffHkvt7WJM5IGuaUa3",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "3zdrl0FdJvv4MC97zk8Qmo",
-      "target": "6uNoywBI6pGJedmCrlM7Eo",
       "kind": "similar",
       "weight": 2
     },
