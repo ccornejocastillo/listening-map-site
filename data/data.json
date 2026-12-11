@@ -1,61 +1,61 @@
 {
   "version": 10,
-  "generated_at": "2026-12-10T18:28:28Z",
+  "generated_at": "2026-12-11T19:47:07Z",
   "window": {
-    "start": "2026-12-03T18:28:28Z",
-    "end": "2026-12-10T18:28:28Z"
+    "start": "2026-12-04T19:47:07Z",
+    "end": "2026-12-11T19:47:07Z"
   },
   "batch": {
-    "id": "2026-12-09",
-    "kind": "wednesday"
+    "id": "2026-12-11",
+    "kind": "friday"
   },
-  "summary": "Your recent listening focused heavily on heavy progressive rock, atmospheric metal, and jazz-influenced alternative rhythms.",
+  "summary": "You have been moving between progressive alt-metal, Chilean hip-hop fusion, and lighter dream pop lately.",
   "pending": false,
   "recommendations": [
     {
-      "type": "roots",
+      "type": "discovery",
       "slot": "main",
-      "anchor": "Pink Floyd",
-      "reason": "Your recent time with classic progressive rock points toward the melodic, atmospheric side of the genre. Camel built expansive instrumental landscapes and soaring guitar passages that bridged early space rock and symphonic prog.",
+      "anchor": "TOOL",
+      "reason": "If you enjoy the complex rhythm sections and heavy atmospheric shifts of TOOL, Fair to Midland offers a dynamic blend of progressive alternative metal driven by intricate arrangements and striking vocal melodies.",
       "artists": [
         {
-          "artist": "Camel",
-          "artist_id": "3Uz6jx81OY2J5K8Z4wmy2P",
-          "spotify_url": "https://open.spotify.com/artist/3Uz6jx81OY2J5K8Z4wmy2P"
-        }
-      ]
-    },
-    {
-      "type": "roots",
-      "slot": "extra",
-      "anchor": "Men I Trust",
-      "reason": "Stepping away from heavy riffing into softer textures, Broadcast laid the blueprint for modern dream pop. Their blend of vintage synthesizers, haunting vocals, and warm production sits right alongside your quieter favorites.",
-      "artists": [
-        {
-          "artist": "Broadcast",
-          "artist_id": "0WtTGUjbur1R1cNzBvbsMU",
-          "spotify_url": "https://open.spotify.com/artist/0WtTGUjbur1R1cNzBvbsMU"
+          "artist": "Fair To Midland",
+          "artist_id": "1GfzxrTlFX1DmRSVqMUvaD",
+          "spotify_url": "https://open.spotify.com/artist/1GfzxrTlFX1DmRSVqMUvaD"
         }
       ]
     },
     {
       "type": "discovery",
       "slot": "extra",
-      "anchor": "Bersuit Vergarabat",
-      "reason": "Moving completely outside your usual genres into international ska and mestizo rock, Mano Negra shares the theatrical energy, brass-tinged bounce, and irreverent spirit of your Latin alternative favorites.",
+      "anchor": "Men I Trust",
+      "reason": "For a softer, melodic turn away from your heavier rotation, TOPS delivers mellow dream-pop and soft indie hooks anchored by smooth basslines similar to Men I Trust.",
       "artists": [
         {
-          "artist": "Mano Negra",
-          "artist_id": "6jq7GptAwkoFiunDhZYqQ2",
-          "spotify_url": "https://open.spotify.com/artist/6jq7GptAwkoFiunDhZYqQ2"
+          "artist": "TOPS",
+          "artist_id": "2SdK1QDmZIP2hk94rSaLl9",
+          "spotify_url": "https://open.spotify.com/artist/2SdK1QDmZIP2hk94rSaLl9"
+        }
+      ]
+    },
+    {
+      "type": "roots",
+      "slot": "extra",
+      "anchor": "Faith No More",
+      "reason": "Connecting to the genre-blending spirit and soulful cover choices of Faith No More, Funkadelic offers a deep dive into psychedelic funk and heavy guitar-driven R&B outside your usual metal and pop scenes.",
+      "artists": [
+        {
+          "artist": "Funkadelic",
+          "artist_id": "450o9jw6AtiQlQkHCdH6Ru",
+          "spotify_url": "https://open.spotify.com/artist/450o9jw6AtiQlQkHCdH6Ru"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-11",
+  "next_batch": "2026-12-14",
   "graph": {
     "start": "2026-10-26",
-    "today": "2026-12-10",
+    "today": "2026-12-11",
     "weeks": [
       {
         "start": "2026-10-26",
@@ -966,6 +966,48 @@
           }
         ],
         "created": "2026-12-09",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Fair To Midland",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-11",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "TOPS",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-11",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Funkadelic",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-11",
         "end": null,
         "status": "open"
       }

@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T18:28:27Z",
+  "generated_at": "2026-12-11T19:47:05Z",
   "nodes": [
+    {
+      "id": "2ziB7fzrXBoh1HUPS6sVFn",
+      "name": "Audioslave",
+      "kind": "yours",
+      "weight": 3,
+      "favorite": true,
+      "scene": "s3"
+    },
     {
       "id": "2CgdffHkvt7WJM5IGuaUa3",
       "name": "González y los Asistentes",
@@ -11,12 +19,12 @@
       "scene": "s7"
     },
     {
-      "id": "1w5Kfo2jwwIPruYS2UWh56",
-      "name": "Pearl Jam",
+      "id": "06Q5VlSAku57lFzyME3HrM",
+      "name": "Ke Personajes",
       "kind": "yours",
       "weight": 3,
-      "favorite": true,
-      "scene": "s3"
+      "favorite": false,
+      "scene": "s6"
     },
     {
       "id": "2yEwvVSSSUkcLeSTNyHKh8",
@@ -27,12 +35,12 @@
       "scene": "s1"
     },
     {
-      "id": "2ziB7fzrXBoh1HUPS6sVFn",
-      "name": "Audioslave",
+      "id": "6MxyNXnnmwQwdW2PD0gXYO",
+      "name": "Bersuit Vergarabat",
       "kind": "yours",
       "weight": 2,
       "favorite": true,
-      "scene": "s3"
+      "scene": "s10"
     },
     {
       "id": "17WostYl0Ep0nyJmA0m2ds",
@@ -57,14 +65,6 @@
       "weight": 2,
       "favorite": false,
       "scene": "s11"
-    },
-    {
-      "id": "06Q5VlSAku57lFzyME3HrM",
-      "name": "Ke Personajes",
-      "kind": "yours",
-      "weight": 2,
-      "favorite": false,
-      "scene": "s6"
     },
     {
       "id": "6XyY86QOPPrYVGvF9ch6wz",
@@ -129,14 +129,6 @@
       "weight": 1,
       "favorite": true,
       "scene": "s3"
-    },
-    {
-      "id": "6MxyNXnnmwQwdW2PD0gXYO",
-      "name": "Bersuit Vergarabat",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": true,
-      "scene": "s10"
     },
     {
       "id": "3OggS6Lzuzojyvd8t8ZAat",
@@ -240,6 +232,14 @@
       "scene": "s2"
     },
     {
+      "id": "1w5Kfo2jwwIPruYS2UWh56",
+      "name": "Pearl Jam",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": true,
+      "scene": "s3"
+    },
+    {
       "id": "4Z8W4fKeB5YxbusRsdQVPb",
       "name": "Radiohead",
       "kind": "yours",
@@ -302,6 +302,22 @@
       "weight": 2,
       "favorite": false,
       "scene": "s3"
+    },
+    {
+      "id": "4lrBMUSk8PiNnCEZfsmPAk",
+      "name": "The Pineapple Thief",
+      "kind": "rec",
+      "weight": 2,
+      "favorite": false,
+      "scene": "s9"
+    },
+    {
+      "id": "7hUmeNCy16IbVdufW26t2H",
+      "name": "Vulkan",
+      "kind": "rec",
+      "weight": 2,
+      "favorite": false,
+      "scene": "s1"
     },
     {
       "id": "56ZTgzPBDge0OvCGgMO3OY",
@@ -429,22 +445,6 @@
       "weight": 1,
       "favorite": false,
       "scene": "s2"
-    },
-    {
-      "id": "4lrBMUSk8PiNnCEZfsmPAk",
-      "name": "The Pineapple Thief",
-      "kind": "rec",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s9"
-    },
-    {
-      "id": "7hUmeNCy16IbVdufW26t2H",
-      "name": "Vulkan",
-      "kind": "rec",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s1"
     },
     {
       "id": "4tPyCwWrsvZ8OKYl7QRavL",
