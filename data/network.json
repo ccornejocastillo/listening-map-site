@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T19:47:05Z",
+  "generated_at": "2026-12-12T18:27:53Z",
   "nodes": [
     {
       "id": "2ziB7fzrXBoh1HUPS6sVFn",
@@ -9,6 +9,14 @@
       "weight": 3,
       "favorite": true,
       "scene": "s3"
+    },
+    {
+      "id": "6MxyNXnnmwQwdW2PD0gXYO",
+      "name": "Bersuit Vergarabat",
+      "kind": "yours",
+      "weight": 3,
+      "favorite": true,
+      "scene": "s10"
     },
     {
       "id": "2CgdffHkvt7WJM5IGuaUa3",
@@ -25,22 +33,6 @@
       "weight": 3,
       "favorite": false,
       "scene": "s6"
-    },
-    {
-      "id": "2yEwvVSSSUkcLeSTNyHKh8",
-      "name": "TOOL",
-      "kind": "yours",
-      "weight": 3,
-      "favorite": true,
-      "scene": "s1"
-    },
-    {
-      "id": "6MxyNXnnmwQwdW2PD0gXYO",
-      "name": "Bersuit Vergarabat",
-      "kind": "yours",
-      "weight": 2,
-      "favorite": true,
-      "scene": "s10"
     },
     {
       "id": "17WostYl0Ep0nyJmA0m2ds",
@@ -97,6 +89,14 @@
       "weight": 2,
       "favorite": true,
       "scene": "s10"
+    },
+    {
+      "id": "2yEwvVSSSUkcLeSTNyHKh8",
+      "name": "TOOL",
+      "kind": "yours",
+      "weight": 2,
+      "favorite": true,
+      "scene": "s1"
     },
     {
       "id": "4DFhHyjvGYa9wxdHUjtDkc",

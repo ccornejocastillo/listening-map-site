@@ -1,9 +1,9 @@
 {
   "version": 10,
-  "generated_at": "2026-12-11T19:47:07Z",
+  "generated_at": "2026-12-12T18:27:55Z",
   "window": {
-    "start": "2026-12-04T19:47:07Z",
-    "end": "2026-12-11T19:47:07Z"
+    "start": "2026-12-05T18:27:55Z",
+    "end": "2026-12-12T18:27:55Z"
   },
   "batch": {
     "id": "2026-12-11",
@@ -55,7 +55,7 @@
   "next_batch": "2026-12-14",
   "graph": {
     "start": "2026-10-26",
-    "today": "2026-12-11",
+    "today": "2026-12-12",
     "weeks": [
       {
         "start": "2026-10-26",
@@ -245,8 +245,29 @@
       },
       {
         "start": "2026-12-07",
-        "weight": 0,
-        "top": []
+        "weight": 1,
+        "top": [
+          {
+            "artist": "Bersuit Vergarabat",
+            "weight": 3,
+            "favorite": true
+          },
+          {
+            "artist": "TOOL",
+            "weight": 2,
+            "favorite": true
+          },
+          {
+            "artist": "SIAMES",
+            "weight": 1,
+            "favorite": true
+          },
+          {
+            "artist": "System Of A Down",
+            "weight": 1,
+            "favorite": true
+          }
+        ]
       }
     ],
     "branches": [
@@ -630,8 +651,8 @@
           }
         ],
         "created": "2026-11-18",
-        "end": null,
-        "status": "second look"
+        "end": "2026-12-12",
+        "status": "paused"
       },
       {
         "type": "discovery",
@@ -686,8 +707,8 @@
           }
         ],
         "created": "2026-11-20",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-12",
+        "status": "paused"
       },
       {
         "type": "roots",
@@ -700,8 +721,8 @@
           }
         ],
         "created": "2026-11-20",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-12",
+        "status": "paused"
       },
       {
         "type": "heirs",
@@ -743,7 +764,7 @@
         ],
         "created": "2026-11-27",
         "end": null,
-        "status": "open"
+        "status": "second look"
       },
       {
         "type": "heirs",
