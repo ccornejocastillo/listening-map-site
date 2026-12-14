@@ -1,0 +1,19 @@
+# Dependabot opens a PR when an action or an npm package has a new version; nothing merges on its own. Actions are
+# pinned by commit, so this is how they get updated.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      npm:
+        patterns: ["*"]
