@@ -1,96 +1,79 @@
 {
   "version": 10,
-  "generated_at": "2026-12-13T17:56:50Z",
+  "generated_at": "2026-12-14T14:24:01Z",
   "window": {
-    "start": "2026-12-06T17:56:50Z",
-    "end": "2026-12-13T17:56:50Z"
+    "start": "2026-12-07T14:24:01Z",
+    "end": "2026-12-14T14:24:01Z"
   },
   "batch": {
-    "id": "2026-12-11",
-    "kind": "friday"
+    "id": "2026-12-14",
+    "kind": "monday"
   },
-  "summary": "You have been moving between progressive alt-metal, Chilean hip-hop fusion, and lighter dream pop lately.",
+  "summary": "This week focuses heavily on energetic Latin alternative and rock releases, led by extensive plays from Bersuit Vergarabat. Intermittent listens to heavier rock and metal add further weight to the rotation. The overall listening leans into familiar rhythmic textures while maintaining a steady pulse.",
   "pending": false,
   "recommendations": [
     {
-      "type": "discovery",
+      "type": "heirs",
       "slot": "main",
-      "anchor": "TOOL",
-      "reason": "If you enjoy the complex rhythm sections and heavy atmospheric shifts of TOOL, Fair to Midland offers a dynamic blend of progressive alternative metal driven by intricate arrangements and striking vocal melodies.",
+      "anchor": "Linkin Park",
+      "reason": "Building on the aggressive rap-metal blend of your recent rotation, this band delivers the same sharp vocal delivery and driving rhythm sections. It fits your current heavy listening habits.",
       "artists": [
         {
-          "artist": "Fair To Midland",
-          "artist_id": "1GfzxrTlFX1DmRSVqMUvaD",
-          "spotify_url": "https://open.spotify.com/artist/1GfzxrTlFX1DmRSVqMUvaD"
+          "artist": "Papa Roach",
+          "artist_id": "4RddZ3iHvSpGV4dvATac9X",
+          "spotify_url": "https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X"
         }
       ]
     },
     {
-      "type": "discovery",
-      "slot": "extra",
-      "anchor": "Men I Trust",
-      "reason": "For a softer, melodic turn away from your heavier rotation, TOPS delivers mellow dream-pop and soft indie hooks anchored by smooth basslines similar to Men I Trust.",
+      "type": "heirs",
+      "slot": "optional",
+      "anchor": "TOOL",
+      "reason": "Their dynamic balance of soaring melodies and complex time signatures offers another angle on progressive songwriting. Give them another spin for their intricate guitar work.",
       "artists": [
         {
-          "artist": "TOPS",
-          "artist_id": "2SdK1QDmZIP2hk94rSaLl9",
-          "spotify_url": "https://open.spotify.com/artist/2SdK1QDmZIP2hk94rSaLl9"
+          "artist": "Caligula's Horse",
+          "artist_id": "6Zd7AjXsoLaweP9FHyudVC",
+          "spotify_url": "https://open.spotify.com/artist/6Zd7AjXsoLaweP9FHyudVC"
         }
-      ]
+      ],
+      "second_look": true
     },
     {
       "type": "roots",
       "slot": "extra",
-      "anchor": "Faith No More",
-      "reason": "Connecting to the genre-blending spirit and soulful cover choices of Faith No More, Funkadelic offers a deep dive into psychedelic funk and heavy guitar-driven R&B outside your usual metal and pop scenes.",
+      "anchor": "Men I Trust",
+      "reason": "Reaching back to your gentler dream pop interests, this group blends hypnotic groove with shimmering vintage keyboard tones. It steps away from heavy metal into a smoother texture.",
       "artists": [
         {
-          "artist": "Funkadelic",
-          "artist_id": "450o9jw6AtiQlQkHCdH6Ru",
-          "spotify_url": "https://open.spotify.com/artist/450o9jw6AtiQlQkHCdH6Ru"
+          "artist": "Stereolab",
+          "artist_id": "3Rj0tDHoX7C5NFq5DKIpHt",
+          "spotify_url": "https://open.spotify.com/artist/3Rj0tDHoX7C5NFq5DKIpHt"
+        }
+      ]
+    },
+    {
+      "type": "discovery",
+      "slot": "extra",
+      "anchor": "González y los Asistentes",
+      "reason": "Connecting to your spoken-word jazz leanings, this artist shifts the regional focus to New Orleans brass and swing. It brings a traditional jazz warmth outside your usual scenes.",
+      "artists": [
+        {
+          "artist": "Kermit Ruffins",
+          "artist_id": "31jfl8olSWuzzR8ABt6Bdk",
+          "spotify_url": "https://open.spotify.com/artist/31jfl8olSWuzzR8ABt6Bdk"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-14",
+  "next_batch": "2026-12-16",
   "graph": {
-    "start": "2026-10-26",
-    "today": "2026-12-13",
+    "start": "2026-11-02",
+    "today": "2026-12-14",
     "weeks": [
       {
-        "start": "2026-10-26",
-        "weight": 3,
-        "top": [
-          {
-            "artist": "Soen",
-            "weight": 2,
-            "favorite": true
-          },
-          {
-            "artist": "Melvins",
-            "weight": 2,
-            "favorite": false
-          },
-          {
-            "artist": "Dope Smoker",
-            "weight": 2,
-            "favorite": false
-          },
-          {
-            "artist": "Car Seat Headrest",
-            "weight": 1,
-            "favorite": false
-          },
-          {
-            "artist": "Black Sabbath",
-            "weight": 1,
-            "favorite": false
-          }
-        ]
-      },
-      {
         "start": "2026-11-02",
-        "weight": 2,
+        "weight": 3,
         "top": [
           {
             "artist": "Soen",
@@ -121,7 +104,7 @@
       },
       {
         "start": "2026-11-09",
-        "weight": 2,
+        "weight": 3,
         "top": [
           {
             "artist": "Pearl Jam",
@@ -268,6 +251,11 @@
             "favorite": true
           }
         ]
+      },
+      {
+        "start": "2026-12-14",
+        "weight": 0,
+        "top": []
       }
     ],
     "branches": [
@@ -1029,6 +1017,48 @@
           }
         ],
         "created": "2026-12-11",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Papa Roach",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-14",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Stereolab",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-14",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Kermit Ruffins",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-14",
         "end": null,
         "status": "open"
       }

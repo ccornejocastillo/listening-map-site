@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T17:56:48Z",
+  "generated_at": "2026-12-14T14:23:59Z",
   "nodes": [
     {
       "id": "2ziB7fzrXBoh1HUPS6sVFn",
@@ -15,8 +15,7 @@
       "name": "Bersuit Vergarabat",
       "kind": "yours",
       "weight": 3,
-      "favorite": true,
-      "scene": "s10"
+      "favorite": true
     },
     {
       "id": "2CgdffHkvt7WJM5IGuaUa3",
@@ -47,32 +46,28 @@
       "name": "Ghost",
       "kind": "yours",
       "weight": 2,
-      "favorite": true,
-      "scene": "s4"
+      "favorite": true
     },
     {
       "id": "5H88ECGf9hb6CqElLAKgld",
       "name": "Hesse Kassel",
       "kind": "yours",
       "weight": 2,
-      "favorite": false,
-      "scene": "s11"
+      "favorite": false
     },
     {
       "id": "6XyY86QOPPrYVGvF9ch6wz",
       "name": "Linkin Park",
       "kind": "yours",
       "weight": 2,
-      "favorite": true,
-      "scene": "s10"
+      "favorite": true
     },
     {
       "id": "1pdmhuBAqiOFaFuXRvLoyy",
       "name": "Macha Y El Bloque Depresivo",
       "kind": "yours",
       "weight": 2,
-      "favorite": false,
-      "scene": "s5"
+      "favorite": false
     },
     {
       "id": "0k17h0D3J5VfsdmQ1iZtE9",
@@ -144,7 +139,7 @@
       "kind": "yours",
       "weight": 1,
       "favorite": false,
-      "scene": "s5"
+      "scene": "s4"
     },
     {
       "id": "6GbCJZrI318Ybm8mY36Of5",
@@ -166,15 +161,15 @@
       "name": "Gnome",
       "kind": "yours",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s4"
     },
     {
       "id": "4ZWex7Cr0HbNkpnTZPCcfO",
       "name": "Julius Popper",
       "kind": "yours",
       "weight": 1,
-      "favorite": true,
-      "scene": "s5"
+      "favorite": true
     },
     {
       "id": "4XbPmAuePPr3JhIoN6WNGP",
@@ -252,8 +247,7 @@
       "name": "System Of A Down",
       "kind": "yours",
       "weight": 1,
-      "favorite": true,
-      "scene": "s10"
+      "favorite": true
     },
     {
       "id": "5INjqkS1o8h1imAzPqGZBb",
@@ -325,7 +319,7 @@
       "kind": "rec",
       "weight": 1,
       "favorite": false,
-      "scene": "s5"
+      "scene": "s4"
     },
     {
       "id": "5M52tdBnJaKSvOpJGz8mfZ",
@@ -348,7 +342,8 @@
       "name": "Dinosaur Jr.",
       "kind": "rec",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s4"
     },
     {
       "id": "6rX8AFY10dsJkJsv23Z9Um",
@@ -846,6 +841,12 @@
       "weight": 2
     },
     {
+      "source": "64tNsm6TnZe2zpcMVMOoHL",
+      "target": "2yEwvVSSSUkcLeSTNyHKh8",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
       "source": "4DWX7u8BV0vZIQSpJQQDWU",
       "target": "2ziB7fzrXBoh1HUPS6sVFn",
       "kind": "similar",
@@ -943,6 +944,12 @@
     },
     {
       "source": "56ZTgzPBDge0OvCGgMO3OY",
+      "target": "7bu3H8JO7d0UbMoVzbo70s",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "56ZTgzPBDge0OvCGgMO3OY",
       "target": "3lzTKwFsOqxtp5cLJ2qbSD",
       "kind": "similar",
       "weight": 2
@@ -952,6 +959,12 @@
       "target": "4tPyCwWrsvZ8OKYl7QRavL",
       "kind": "similar",
       "weight": 1
+    },
+    {
+      "source": "3j7kmtxJ0aptdHr9ZCnEkp",
+      "target": "5rLsN2LxYaEPLa1N7I2mPB",
+      "kind": "similar",
+      "weight": 2
     },
     {
       "source": "5M52tdBnJaKSvOpJGz8mfZ",
@@ -1040,6 +1053,12 @@
     {
       "source": "267VY6GX5LyU5c9M85ECZQ",
       "target": "5rLsN2LxYaEPLa1N7I2mPB",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "6GbCJZrI318Ybm8mY36Of5",
+      "target": "5eAWCfyUhZtHHtBdNk56l1",
       "kind": "similar",
       "weight": 1
     },
@@ -1140,6 +1159,12 @@
       "weight": 1
     },
     {
+      "source": "5TdXaKb1xnSzfFc0a0SlcW",
+      "target": "2yEwvVSSSUkcLeSTNyHKh8",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
       "source": "0T7JQxpy1Li93vLNirbv0Z",
       "target": "5xUf6j4upBrXZPg6AI4MRK",
       "kind": "similar",
@@ -1156,6 +1181,18 @@
       "target": "0iHb0mCbqZTYeb4y9Pirrd",
       "kind": "similar",
       "weight": 2
+    },
+    {
+      "source": "6FXMGgJwohJLUSr5nVlf9X",
+      "target": "6liAMWkVf5LH7YR9yfFy1Y",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "6FXMGgJwohJLUSr5nVlf9X",
+      "target": "4Z8W4fKeB5YxbusRsdQVPb",
+      "kind": "similar",
+      "weight": 1
     },
     {
       "source": "6aVjo0xHSiuW5hkasoYSR3",
@@ -1266,6 +1303,18 @@
       "weight": 2
     },
     {
+      "source": "5yjbUO1Jocui7RKE30zfLT",
+      "target": "2CWWgbxApjbyByxBBCvGTm",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "5yjbUO1Jocui7RKE30zfLT",
+      "target": "5NXHXK6hOCotCF8lvGM1I0",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
       "source": "38uWD5h115pdz278q4rwZW",
       "target": "1l2cyuwystFDLEnXr254a1",
       "kind": "similar",
@@ -1314,7 +1363,19 @@
       "weight": 1
     },
     {
+      "source": "4lrBMUSk8PiNnCEZfsmPAk",
+      "target": "5NXHXK6hOCotCF8lvGM1I0",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
       "source": "2yEwvVSSSUkcLeSTNyHKh8",
+      "target": "6rX8AFY10dsJkJsv23Z9Um",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "7hUmeNCy16IbVdufW26t2H",
       "target": "6rX8AFY10dsJkJsv23Z9Um",
       "kind": "similar",
       "weight": 2
@@ -1326,26 +1387,32 @@
       "weight": 2
     },
     {
-      "source": "64tNsm6TnZe2zpcMVMOoHL",
-      "target": "2yEwvVSSSUkcLeSTNyHKh8",
+      "source": "4DFhHyjvGYa9wxdHUjtDkc",
+      "target": "4DWX7u8BV0vZIQSpJQQDWU",
       "kind": "similar",
       "weight": 1
     },
     {
-      "source": "56ZTgzPBDge0OvCGgMO3OY",
-      "target": "7bu3H8JO7d0UbMoVzbo70s",
+      "source": "4DFhHyjvGYa9wxdHUjtDkc",
+      "target": "5xUf6j4upBrXZPg6AI4MRK",
       "kind": "similar",
       "weight": 1
     },
     {
-      "source": "3j7kmtxJ0aptdHr9ZCnEkp",
-      "target": "5rLsN2LxYaEPLa1N7I2mPB",
+      "source": "5M52tdBnJaKSvOpJGz8mfZ",
+      "target": "6CLbqb5cObaXRBi4qvcKmO",
       "kind": "similar",
-      "weight": 2
+      "weight": 1
     },
     {
       "source": "5M52tdBnJaKSvOpJGz8mfZ",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5Wabl1lPdNOeIn0SQ5A1mp",
+      "target": "5INjqkS1o8h1imAzPqGZBb",
       "kind": "similar",
       "weight": 1
     },
@@ -1356,14 +1423,20 @@
       "weight": 1
     },
     {
-      "source": "6GbCJZrI318Ybm8mY36Of5",
-      "target": "5eAWCfyUhZtHHtBdNk56l1",
+      "source": "267VY6GX5LyU5c9M85ECZQ",
+      "target": "3j7kmtxJ0aptdHr9ZCnEkp",
       "kind": "similar",
       "weight": 1
     },
     {
       "source": "6CLbqb5cObaXRBi4qvcKmO",
       "target": "6aVjo0xHSiuW5hkasoYSR3",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "6XyY86QOPPrYVGvF9ch6wz",
+      "target": "2UazAtjfzqBF0Nho2awK4z",
       "kind": "similar",
       "weight": 1
     },
@@ -1392,24 +1465,6 @@
       "weight": 1
     },
     {
-      "source": "5TdXaKb1xnSzfFc0a0SlcW",
-      "target": "2yEwvVSSSUkcLeSTNyHKh8",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "6FXMGgJwohJLUSr5nVlf9X",
-      "target": "6liAMWkVf5LH7YR9yfFy1Y",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "6FXMGgJwohJLUSr5nVlf9X",
-      "target": "4Z8W4fKeB5YxbusRsdQVPb",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
       "source": "4oJP24bXA2fbdVmNGNmCtt",
       "target": "5eAWCfyUhZtHHtBdNk56l1",
       "kind": "similar",
@@ -1418,6 +1473,12 @@
     {
       "source": "6aVjo0xHSiuW5hkasoYSR3",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "0k17h0D3J5VfsdmQ1iZtE9",
+      "target": "4lrBMUSk8PiNnCEZfsmPAk",
       "kind": "similar",
       "weight": 1
     },
@@ -1453,21 +1514,9 @@
     },
     {
       "source": "5yjbUO1Jocui7RKE30zfLT",
-      "target": "2CWWgbxApjbyByxBBCvGTm",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
-      "source": "5yjbUO1Jocui7RKE30zfLT",
       "target": "0k17h0D3J5VfsdmQ1iZtE9",
       "kind": "similar",
       "weight": 1
-    },
-    {
-      "source": "5yjbUO1Jocui7RKE30zfLT",
-      "target": "5NXHXK6hOCotCF8lvGM1I0",
-      "kind": "similar",
-      "weight": 2
     },
     {
       "source": "5yjbUO1Jocui7RKE30zfLT",
@@ -1488,10 +1537,16 @@
       "weight": 1
     },
     {
-      "source": "4lrBMUSk8PiNnCEZfsmPAk",
-      "target": "5NXHXK6hOCotCF8lvGM1I0",
+      "source": "5INjqkS1o8h1imAzPqGZBb",
+      "target": "4tPyCwWrsvZ8OKYl7QRavL",
       "kind": "similar",
-      "weight": 2
+      "weight": 1
+    },
+    {
+      "source": "7bu3H8JO7d0UbMoVzbo70s",
+      "target": "3lzTKwFsOqxtp5cLJ2qbSD",
+      "kind": "similar",
+      "weight": 1
     },
     {
       "source": "4lrBMUSk8PiNnCEZfsmPAk",
@@ -1510,12 +1565,6 @@
       "target": "38uWD5h115pdz278q4rwZW",
       "kind": "similar",
       "weight": 1
-    },
-    {
-      "source": "7hUmeNCy16IbVdufW26t2H",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
-      "kind": "similar",
-      "weight": 2
     },
     {
       "source": "7hUmeNCy16IbVdufW26t2H",
@@ -1575,11 +1624,7 @@
     },
     {
       "id": "s4",
-      "name": "heavy & doom metal"
-    },
-    {
-      "id": "s5",
-      "name": "indie rock"
+      "name": "stoner & indie rock"
     },
     {
       "id": "s6",
@@ -1592,28 +1637,9 @@
     {
       "id": "s9",
       "name": "prog & art rock"
-    },
-    {
-      "id": "s10",
-      "name": "nu & rap metal"
-    },
-    {
-      "id": "s11",
-      "name": "screamo & math rock"
     }
   ],
   "weeks": [
-    {
-      "start": "2026-11-02",
-      "in_scene": 0.71,
-      "spread": 0.77,
-      "one_scene": 0.78,
-      "shares": {
-        "s1": 0.32,
-        "s2": 0.21,
-        "s3": 0.18
-      }
-    },
     {
       "start": "2026-11-09",
       "in_scene": 0.41,
@@ -1662,6 +1688,15 @@
         "s3": 0.06,
         "s7": 0.08,
         "s9": 0.19
+      }
+    },
+    {
+      "start": "2026-12-07",
+      "in_scene": 0.11,
+      "spread": -0.0,
+      "one_scene": null,
+      "shares": {
+        "s1": 0.11
       }
     }
   ]
