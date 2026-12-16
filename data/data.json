@@ -1,79 +1,78 @@
 {
   "version": 10,
-  "generated_at": "2026-12-15T23:22:17Z",
+  "generated_at": "2026-12-16T14:38:40Z",
   "window": {
-    "start": "2026-12-08T23:22:17Z",
-    "end": "2026-12-15T23:22:17Z"
+    "start": "2026-12-09T14:38:40Z",
+    "end": "2026-12-16T14:38:40Z"
   },
   "batch": {
-    "id": "2026-12-14",
-    "kind": "monday"
+    "id": "2026-12-16",
+    "kind": "wednesday"
   },
-  "summary": "This week focuses heavily on energetic Latin alternative and rock releases, led by extensive plays from Bersuit Vergarabat. Intermittent listens to heavier rock and metal add further weight to the rotation. The overall listening leans into familiar rhythmic textures while maintaining a steady pulse.",
+  "summary": "You spent the last few days listening to Bersuit Vergarabat alongside rock and metal.",
   "pending": false,
   "recommendations": [
     {
       "type": "heirs",
       "slot": "main",
-      "anchor": "Linkin Park",
-      "reason": "Building on the aggressive rap-metal blend of your recent rotation, this band delivers the same sharp vocal delivery and driving rhythm sections. It fits your current heavy listening habits.",
+      "anchor": "Bersuit Vergarabat",
+      "reason": "Since you have been immersed in Bersuit Vergarabat, this band shares the same Argentine rock foundation and energetic drive.",
       "artists": [
         {
-          "artist": "Papa Roach",
-          "artist_id": "4RddZ3iHvSpGV4dvATac9X",
-          "spotify_url": "https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X"
+          "artist": "Las Pelotas",
+          "artist_id": "1Qv4E1VgZOGnOYd99Kp5Bs",
+          "spotify_url": "https://open.spotify.com/artist/1Qv4E1VgZOGnOYd99Kp5Bs"
         }
       ]
     },
     {
-      "type": "heirs",
+      "type": "come back",
       "slot": "optional",
-      "anchor": "TOOL",
-      "reason": "Their dynamic balance of soaring melodies and complex time signatures offers another angle on progressive songwriting. Give them another spin for their intricate guitar work.",
+      "anchor": null,
+      "reason": "You played Tokyo Tea Room 25 times around October 2026, and not once in the last 30 days.",
       "artists": [
         {
-          "artist": "Caligula's Horse",
-          "artist_id": "6Zd7AjXsoLaweP9FHyudVC",
-          "spotify_url": "https://open.spotify.com/artist/6Zd7AjXsoLaweP9FHyudVC"
+          "artist": "Tokyo Tea Room",
+          "artist_id": "3lzTKwFsOqxtp5cLJ2qbSD",
+          "spotify_url": "https://open.spotify.com/artist/3lzTKwFsOqxtp5cLJ2qbSD"
         }
-      ],
-      "second_look": true
+      ]
     },
     {
       "type": "roots",
       "slot": "extra",
-      "anchor": "Men I Trust",
-      "reason": "Reaching back to your gentler dream pop interests, this group blends hypnotic groove with shimmering vintage keyboard tones. It steps away from heavy metal into a smoother texture.",
+      "anchor": "Alice In Chains",
+      "reason": "Branching out from your grunge favorites, this band offers a similarly raw and moody atmosphere with a distinct psychedelic edge.",
       "artists": [
         {
-          "artist": "Stereolab",
-          "artist_id": "3Rj0tDHoX7C5NFq5DKIpHt",
-          "spotify_url": "https://open.spotify.com/artist/3Rj0tDHoX7C5NFq5DKIpHt"
+          "artist": "Screaming Trees",
+          "artist_id": "3Ukr3Ufjg8ygRJv7Ww887f",
+          "spotify_url": "https://open.spotify.com/artist/3Ukr3Ufjg8ygRJv7Ww887f"
         }
       ]
     },
     {
-      "type": "discovery",
+      "type": "roots",
       "slot": "extra",
-      "anchor": "González y los Asistentes",
-      "reason": "Connecting to your spoken-word jazz leanings, this artist shifts the regional focus to New Orleans brass and swing. It brings a traditional jazz warmth outside your usual scenes.",
+      "anchor": "System Of A Down",
+      "reason": "Stepping into classic Brazilian heavy metal, this bridges the gap to your aggressive alternative favorites with its raw intensity, fast tempos, and politically charged edge.",
       "artists": [
         {
-          "artist": "Kermit Ruffins",
-          "artist_id": "31jfl8olSWuzzR8ABt6Bdk",
-          "spotify_url": "https://open.spotify.com/artist/31jfl8olSWuzzR8ABt6Bdk"
+          "artist": "Sepultura",
+          "artist_id": "6JW8wliOEwaDZ231ZY7cf4",
+          "spotify_url": "https://open.spotify.com/artist/6JW8wliOEwaDZ231ZY7cf4"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-16",
+  "next_batch": "2026-12-18",
   "graph": {
     "start": "2026-11-02",
-    "today": "2026-12-15",
+    "today": "2026-12-16",
     "weeks": [
       {
         "start": "2026-11-02",
-        "weight": 3,
+        "weight": 2,
         "top": [
           {
             "artist": "Soen",
@@ -254,8 +253,34 @@
       },
       {
         "start": "2026-12-14",
-        "weight": 0,
-        "top": []
+        "weight": 3,
+        "top": [
+          {
+            "artist": "Starlace",
+            "weight": 1,
+            "favorite": false
+          },
+          {
+            "artist": "Rhyaene",
+            "weight": 1,
+            "favorite": false
+          },
+          {
+            "artist": "Calmist",
+            "weight": 1,
+            "favorite": false
+          },
+          {
+            "artist": "Arnar Egilsson",
+            "weight": 1,
+            "favorite": false
+          },
+          {
+            "artist": "City Whisper",
+            "weight": 1,
+            "favorite": false
+          }
+        ]
       }
     ],
     "branches": [
@@ -1059,6 +1084,62 @@
           }
         ],
         "created": "2026-12-14",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "come back",
+        "slot": "optional",
+        "artists": [
+          {
+            "name": "Tokyo Tea Room",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-16",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Las Pelotas",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-16",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Screaming Trees",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-16",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Sepultura",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-16",
         "end": null,
         "status": "open"
       }
