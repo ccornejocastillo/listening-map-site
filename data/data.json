@@ -1,9 +1,9 @@
 {
   "version": 10,
-  "generated_at": "2026-12-16T14:38:40Z",
+  "generated_at": "2026-12-17T10:00:02Z",
   "window": {
-    "start": "2026-12-09T14:38:40Z",
-    "end": "2026-12-16T14:38:40Z"
+    "start": "2026-12-10T10:00:02Z",
+    "end": "2026-12-17T10:00:02Z"
   },
   "batch": {
     "id": "2026-12-16",
@@ -68,11 +68,11 @@
   "next_batch": "2026-12-18",
   "graph": {
     "start": "2026-11-02",
-    "today": "2026-12-16",
+    "today": "2026-12-17",
     "weeks": [
       {
         "start": "2026-11-02",
-        "weight": 2,
+        "weight": 3,
         "top": [
           {
             "artist": "Soen",
@@ -253,8 +253,13 @@
       },
       {
         "start": "2026-12-14",
-        "weight": 3,
+        "weight": 2,
         "top": [
+          {
+            "artist": "Maria y los Templos",
+            "weight": 2,
+            "favorite": false
+          },
           {
             "artist": "Starlace",
             "weight": 1,
@@ -272,11 +277,6 @@
           },
           {
             "artist": "Arnar Egilsson",
-            "weight": 1,
-            "favorite": false
-          },
-          {
-            "artist": "City Whisper",
             "weight": 1,
             "favorite": false
           }
@@ -1107,8 +1107,8 @@
         "artists": [
           {
             "name": "Las Pelotas",
-            "played": false,
-            "last_played": null
+            "played": true,
+            "last_played": "2026-12-16"
           }
         ],
         "created": "2026-12-16",
