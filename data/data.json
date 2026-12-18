@@ -1,74 +1,61 @@
 {
   "version": 10,
-  "generated_at": "2026-12-17T10:00:02Z",
+  "generated_at": "2026-12-18T09:48:38Z",
   "window": {
-    "start": "2026-12-10T10:00:02Z",
-    "end": "2026-12-17T10:00:02Z"
+    "start": "2026-12-11T09:48:38Z",
+    "end": "2026-12-18T09:48:38Z"
   },
   "batch": {
-    "id": "2026-12-16",
-    "kind": "wednesday"
+    "id": "2026-12-18",
+    "kind": "friday"
   },
-  "summary": "You spent the last few days listening to Bersuit Vergarabat alongside rock and metal.",
+  "summary": "Your recent listening has revolved around heavy progressive metal, energetic alternative rock, and smooth jazz-infused hip-hop beats.",
   "pending": false,
   "recommendations": [
     {
       "type": "heirs",
       "slot": "main",
-      "anchor": "Bersuit Vergarabat",
-      "reason": "Since you have been immersed in Bersuit Vergarabat, this band shares the same Argentine rock foundation and energetic drive.",
+      "anchor": "TOOL",
+      "reason": "If you enjoy the heavy, intricate rhythmic grooves and soaring atmospheric vocals of TOOL, Dead Letter Circus delivers a similarly polished, dynamic edge. Their melodic take on progressive alternative metal builds driving guitar work around precise, polyrhythmic percussion.",
       "artists": [
         {
-          "artist": "Las Pelotas",
-          "artist_id": "1Qv4E1VgZOGnOYd99Kp5Bs",
-          "spotify_url": "https://open.spotify.com/artist/1Qv4E1VgZOGnOYd99Kp5Bs"
+          "artist": "Dead Letter Circus",
+          "artist_id": "3NW2VkBpoHFv327eSuH490",
+          "spotify_url": "https://open.spotify.com/artist/3NW2VkBpoHFv327eSuH490"
         }
       ]
     },
     {
-      "type": "come back",
-      "slot": "optional",
-      "anchor": null,
-      "reason": "You played Tokyo Tea Room 25 times around October 2026, and not once in the last 30 days.",
+      "type": "heirs",
+      "slot": "extra",
+      "anchor": "Pearl Jam",
+      "reason": "Drawing from the raw grit and dramatic vocal delivery of Pearl Jam, Toadies bring a sharp, punchy alternative rock energy. Their guitar-driven sound bridges nineties grunge tension with immediate hook-filled songwriting.",
       "artists": [
         {
-          "artist": "Tokyo Tea Room",
-          "artist_id": "3lzTKwFsOqxtp5cLJ2qbSD",
-          "spotify_url": "https://open.spotify.com/artist/3lzTKwFsOqxtp5cLJ2qbSD"
+          "artist": "Toadies",
+          "artist_id": "2QMMktUMtwMSwUZATX1cRO",
+          "spotify_url": "https://open.spotify.com/artist/2QMMktUMtwMSwUZATX1cRO"
         }
       ]
     },
     {
       "type": "roots",
       "slot": "extra",
-      "anchor": "Alice In Chains",
-      "reason": "Branching out from your grunge favorites, this band offers a similarly raw and moody atmosphere with a distinct psychedelic edge.",
+      "anchor": "Pink Floyd",
+      "reason": "If you appreciate the lush, atmospheric orchestration and expansive arrangements of Pink Floyd, Arthur Verocai offers a completely different sonic world through 1970s Brazilian psych-folk and jazz-samba. His self-titled masterwork layers rich strings and warm acoustic guitars into cinematic soundscapes.",
       "artists": [
         {
-          "artist": "Screaming Trees",
-          "artist_id": "3Ukr3Ufjg8ygRJv7Ww887f",
-          "spotify_url": "https://open.spotify.com/artist/3Ukr3Ufjg8ygRJv7Ww887f"
-        }
-      ]
-    },
-    {
-      "type": "roots",
-      "slot": "extra",
-      "anchor": "System Of A Down",
-      "reason": "Stepping into classic Brazilian heavy metal, this bridges the gap to your aggressive alternative favorites with its raw intensity, fast tempos, and politically charged edge.",
-      "artists": [
-        {
-          "artist": "Sepultura",
-          "artist_id": "6JW8wliOEwaDZ231ZY7cf4",
-          "spotify_url": "https://open.spotify.com/artist/6JW8wliOEwaDZ231ZY7cf4"
+          "artist": "Arthur Verocai",
+          "artist_id": "1tP3R35TdPW8BMwmTPOoVZ",
+          "spotify_url": "https://open.spotify.com/artist/1tP3R35TdPW8BMwmTPOoVZ"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-18",
+  "next_batch": "2026-12-21",
   "graph": {
     "start": "2026-11-02",
-    "today": "2026-12-17",
+    "today": "2026-12-18",
     "weeks": [
       {
         "start": "2026-11-02",
@@ -256,8 +243,13 @@
         "weight": 2,
         "top": [
           {
-            "artist": "Maria y los Templos",
+            "artist": "All Them Witches",
             "weight": 2,
+            "favorite": false
+          },
+          {
+            "artist": "Maria y los Templos",
+            "weight": 1,
             "favorite": false
           },
           {
@@ -272,11 +264,6 @@
           },
           {
             "artist": "Calmist",
-            "weight": 1,
-            "favorite": false
-          },
-          {
-            "artist": "Arnar Egilsson",
             "weight": 1,
             "favorite": false
           }
@@ -1140,6 +1127,48 @@
           }
         ],
         "created": "2026-12-16",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Dead Letter Circus",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-18",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Toadies",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-18",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Arthur Verocai",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-18",
         "end": null,
         "status": "open"
       }
