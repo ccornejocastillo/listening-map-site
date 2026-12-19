@@ -1,9 +1,9 @@
 {
   "version": 10,
-  "generated_at": "2026-12-18T09:48:38Z",
+  "generated_at": "2026-12-19T09:22:10Z",
   "window": {
-    "start": "2026-12-11T09:48:38Z",
-    "end": "2026-12-18T09:48:38Z"
+    "start": "2026-12-12T09:22:10Z",
+    "end": "2026-12-19T09:22:10Z"
   },
   "batch": {
     "id": "2026-12-18",
@@ -55,7 +55,7 @@
   "next_batch": "2026-12-21",
   "graph": {
     "start": "2026-11-02",
-    "today": "2026-12-18",
+    "today": "2026-12-19",
     "weeks": [
       {
         "start": "2026-11-02",
@@ -497,8 +497,8 @@
           }
         ],
         "created": "2026-11-09",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-19",
+        "status": "tried"
       },
       {
         "type": "discovery",
@@ -609,8 +609,8 @@
           }
         ],
         "created": "2026-11-16",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-19",
+        "status": "tried"
       },
       {
         "type": "discovery",
@@ -637,8 +637,8 @@
           }
         ],
         "created": "2026-11-16",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-19",
+        "status": "tried"
       },
       {
         "type": "roots",
@@ -1136,8 +1136,8 @@
         "artists": [
           {
             "name": "Dead Letter Circus",
-            "played": false,
-            "last_played": null
+            "played": true,
+            "last_played": "2026-12-18"
           }
         ],
         "created": "2026-12-18",
@@ -1197,6 +1197,33 @@
     ],
     "tried": [
       {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          "Stone Temple Pilots"
+        ],
+        "anchor": "Alice In Chains",
+        "date": "2026-12-19"
+      },
+      {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          "Rishloo"
+        ],
+        "anchor": "TOOL",
+        "date": "2026-12-19"
+      },
+      {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          "BADBADNOTGOOD"
+        ],
+        "anchor": "Como Asesinar a Felipes",
+        "date": "2026-12-19"
+      },
+      {
         "type": "heirs",
         "slot": "main",
         "artists": [
@@ -1222,33 +1249,6 @@
         ],
         "anchor": "Soen",
         "date": "2026-12-07"
-      },
-      {
-        "type": "discovery",
-        "slot": "main",
-        "artists": [
-          "Beach House"
-        ],
-        "anchor": "Men I Trust",
-        "date": "2026-12-04"
-      },
-      {
-        "type": "heirs",
-        "slot": "extra",
-        "artists": [
-          "Karnivool"
-        ],
-        "anchor": "TOOL",
-        "date": "2026-12-04"
-      },
-      {
-        "type": "roots",
-        "slot": "main",
-        "artists": [
-          "The Cure"
-        ],
-        "anchor": "Tokyo Tea Room",
-        "date": "2026-12-01"
       }
     ]
   }

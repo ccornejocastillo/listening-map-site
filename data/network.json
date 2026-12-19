@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T09:48:36Z",
+  "generated_at": "2026-12-19T09:22:08Z",
   "nodes": [
-    {
-      "id": "2ziB7fzrXBoh1HUPS6sVFn",
-      "name": "Audioslave",
-      "kind": "yours",
-      "weight": 3,
-      "favorite": true,
-      "scene": "s3"
-    },
     {
       "id": "6MxyNXnnmwQwdW2PD0gXYO",
       "name": "Bersuit Vergarabat",
@@ -45,13 +37,6 @@
       "kind": "yours",
       "weight": 2,
       "favorite": false
-    },
-    {
-      "id": "6XyY86QOPPrYVGvF9ch6wz",
-      "name": "Linkin Park",
-      "kind": "yours",
-      "weight": 2,
-      "favorite": true
     },
     {
       "id": "1pdmhuBAqiOFaFuXRvLoyy",
@@ -110,6 +95,14 @@
     {
       "id": "4DWX7u8BV0vZIQSpJQQDWU",
       "name": "Alter Bridge",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": true,
+      "scene": "s3"
+    },
+    {
+      "id": "2ziB7fzrXBoh1HUPS6sVFn",
+      "name": "Audioslave",
       "kind": "yours",
       "weight": 1,
       "favorite": true,
@@ -184,6 +177,13 @@
       "weight": 1,
       "favorite": true,
       "scene": "s7"
+    },
+    {
+      "id": "6XyY86QOPPrYVGvF9ch6wz",
+      "name": "Linkin Park",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": true
     },
     {
       "id": "0ZCO8oVkMj897cKgFH7fRW",
@@ -279,6 +279,14 @@
       "scene": "s3"
     },
     {
+      "id": "5TdXaKb1xnSzfFc0a0SlcW",
+      "name": "Lucid Planet",
+      "kind": "rec",
+      "weight": 2,
+      "favorite": false,
+      "scene": "s1"
+    },
+    {
       "id": "4lrBMUSk8PiNnCEZfsmPAk",
       "name": "The Pineapple Thief",
       "kind": "rec",
@@ -327,6 +335,13 @@
       "scene": "s4"
     },
     {
+      "id": "3NW2VkBpoHFv327eSuH490",
+      "name": "Dead Letter Circus",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false
+    },
+    {
       "id": "6rX8AFY10dsJkJsv23Z9Um",
       "name": "Karnivool",
       "kind": "rec",
@@ -356,14 +371,6 @@
       "kind": "rec",
       "weight": 1,
       "favorite": false
-    },
-    {
-      "id": "5TdXaKb1xnSzfFc0a0SlcW",
-      "name": "Lucid Planet",
-      "kind": "rec",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s1"
     },
     {
       "id": "6FXMGgJwohJLUSr5nVlf9X",
@@ -532,6 +539,11 @@
       "kind": "anchor"
     },
     {
+      "source": "2yEwvVSSSUkcLeSTNyHKh8",
+      "target": "3NW2VkBpoHFv327eSuH490",
+      "kind": "anchor"
+    },
+    {
       "source": "0k17h0D3J5VfsdmQ1iZtE9",
       "target": "1w5Kfo2jwwIPruYS2UWh56",
       "kind": "together",
@@ -586,12 +598,6 @@
       "weight": 2
     },
     {
-      "source": "1w5Kfo2jwwIPruYS2UWh56",
-      "target": "6MxyNXnnmwQwdW2PD0gXYO",
-      "kind": "together",
-      "weight": 1
-    },
-    {
       "source": "2yEwvVSSSUkcLeSTNyHKh8",
       "target": "3zmfs9cQwzJl575W1ZYXeT",
       "kind": "together",
@@ -606,12 +612,6 @@
     {
       "source": "2yEwvVSSSUkcLeSTNyHKh8",
       "target": "6MxyNXnnmwQwdW2PD0gXYO",
-      "kind": "together",
-      "weight": 1
-    },
-    {
-      "source": "4Z8W4fKeB5YxbusRsdQVPb",
-      "target": "5rLsN2LxYaEPLa1N7I2mPB",
       "kind": "together",
       "weight": 1
     },
