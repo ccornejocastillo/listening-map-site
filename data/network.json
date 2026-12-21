@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T16:03:19Z",
+  "generated_at": "2026-12-21T17:25:47Z",
   "nodes": [
     {
       "id": "6MxyNXnnmwQwdW2PD0gXYO",
@@ -73,8 +73,7 @@
       "name": "Agrupación Marilyn",
       "kind": "yours",
       "weight": 1,
-      "favorite": false,
-      "scene": "s6"
+      "favorite": false
     },
     {
       "id": "64tNsm6TnZe2zpcMVMOoHL",
@@ -113,8 +112,7 @@
       "name": "Congelador",
       "kind": "yours",
       "weight": 1,
-      "favorite": false,
-      "scene": "s7"
+      "favorite": false
     },
     {
       "id": "43sZBwHjahUvgbx1WNIkIz",
@@ -129,8 +127,7 @@
       "name": "El Mató a un Policía Motorizado",
       "kind": "yours",
       "weight": 1,
-      "favorite": false,
-      "scene": "s4"
+      "favorite": false
     },
     {
       "id": "6GbCJZrI318Ybm8mY36Of5",
@@ -152,8 +149,7 @@
       "name": "González y los Asistentes",
       "kind": "yours",
       "weight": 1,
-      "favorite": true,
-      "scene": "s7"
+      "favorite": true
     },
     {
       "id": "4ZWex7Cr0HbNkpnTZPCcfO",
@@ -182,8 +178,7 @@
       "name": "Los Ángeles Azules",
       "kind": "yours",
       "weight": 1,
-      "favorite": false,
-      "scene": "s6"
+      "favorite": false
     },
     {
       "id": "0T7JQxpy1Li93vLNirbv0Z",
@@ -237,8 +232,7 @@
       "name": "Soen",
       "kind": "yours",
       "weight": 1,
-      "favorite": true,
-      "scene": "s1"
+      "favorite": true
     },
     {
       "id": "5xUf6j4upBrXZPg6AI4MRK",
@@ -291,16 +285,14 @@
       "name": "The Pineapple Thief",
       "kind": "rec",
       "weight": 2,
-      "favorite": false,
-      "scene": "s9"
+      "favorite": false
     },
     {
       "id": "7hUmeNCy16IbVdufW26t2H",
       "name": "Vulkan",
       "kind": "rec",
       "weight": 2,
-      "favorite": false,
-      "scene": "s1"
+      "favorite": false
     },
     {
       "id": "65dGLGjkw3UbddUg2GKQoZ",
@@ -323,8 +315,7 @@
       "name": "Bestia Bebé",
       "kind": "rec",
       "weight": 1,
-      "favorite": false,
-      "scene": "s4"
+      "favorite": false
     },
     {
       "id": "5M52tdBnJaKSvOpJGz8mfZ",
@@ -339,7 +330,8 @@
       "name": "Dead Letter Circus",
       "kind": "rec",
       "weight": 1,
-      "favorite": false
+      "favorite": false,
+      "scene": "s1"
     },
     {
       "id": "6rX8AFY10dsJkJsv23Z9Um",
@@ -354,8 +346,7 @@
       "name": "Katatonia",
       "kind": "rec",
       "weight": 1,
-      "favorite": false,
-      "scene": "s1"
+      "favorite": false
     },
     {
       "id": "7M1FPw29m5FbicYzS2xdpi",
@@ -385,8 +376,7 @@
       "name": "Porcupine Tree",
       "kind": "rec",
       "weight": 1,
-      "favorite": false,
-      "scene": "s9"
+      "favorite": false
     },
     {
       "id": "6liAMWkVf5LH7YR9yfFy1Y",
@@ -409,8 +399,7 @@
       "name": "Riverside",
       "kind": "rec",
       "weight": 1,
-      "favorite": false,
-      "scene": "s9"
+      "favorite": false
     },
     {
       "id": "2UazAtjfzqBF0Nho2awK4z",
@@ -928,9 +917,21 @@
     },
     {
       "source": "6XyY86QOPPrYVGvF9ch6wz",
+      "target": "2UazAtjfzqBF0Nho2awK4z",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "6XyY86QOPPrYVGvF9ch6wz",
       "target": "5eAWCfyUhZtHHtBdNk56l1",
       "kind": "similar",
       "weight": 1
+    },
+    {
+      "source": "5TdXaKb1xnSzfFc0a0SlcW",
+      "target": "1l2cyuwystFDLEnXr254a1",
+      "kind": "similar",
+      "weight": 2
     },
     {
       "source": "5TdXaKb1xnSzfFc0a0SlcW",
@@ -1119,6 +1120,12 @@
       "weight": 2
     },
     {
+      "source": "4lrBMUSk8PiNnCEZfsmPAk",
+      "target": "5yjbUO1Jocui7RKE30zfLT",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
       "source": "2yEwvVSSSUkcLeSTNyHKh8",
       "target": "6rX8AFY10dsJkJsv23Z9Um",
       "kind": "similar",
@@ -1143,6 +1150,30 @@
       "weight": 1
     },
     {
+      "source": "4DFhHyjvGYa9wxdHUjtDkc",
+      "target": "2UazAtjfzqBF0Nho2awK4z",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "29Wmfm1CojrjQ3aQP0FI65",
+      "target": "6aVjo0xHSiuW5hkasoYSR3",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "65dGLGjkw3UbddUg2GKQoZ",
+      "target": "4tPyCwWrsvZ8OKYl7QRavL",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "56ZTgzPBDge0OvCGgMO3OY",
+      "target": "6liAMWkVf5LH7YR9yfFy1Y",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
       "source": "5M52tdBnJaKSvOpJGz8mfZ",
       "target": "6CLbqb5cObaXRBi4qvcKmO",
       "kind": "similar",
@@ -1161,14 +1192,32 @@
       "weight": 1
     },
     {
-      "source": "6CLbqb5cObaXRBi4qvcKmO",
-      "target": "6aVjo0xHSiuW5hkasoYSR3",
+      "source": "3NW2VkBpoHFv327eSuH490",
+      "target": "6rX8AFY10dsJkJsv23Z9Um",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "3NW2VkBpoHFv327eSuH490",
+      "target": "1l2cyuwystFDLEnXr254a1",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "6GbCJZrI318Ybm8mY36Of5",
+      "target": "5xUf6j4upBrXZPg6AI4MRK",
       "kind": "similar",
       "weight": 1
     },
     {
-      "source": "6XyY86QOPPrYVGvF9ch6wz",
-      "target": "2UazAtjfzqBF0Nho2awK4z",
+      "source": "1Qp56T7n950O3EGMsSl81D",
+      "target": "5xUf6j4upBrXZPg6AI4MRK",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "6CLbqb5cObaXRBi4qvcKmO",
+      "target": "6aVjo0xHSiuW5hkasoYSR3",
       "kind": "similar",
       "weight": 1
     },
@@ -1186,12 +1235,6 @@
     },
     {
       "source": "5TdXaKb1xnSzfFc0a0SlcW",
-      "target": "1l2cyuwystFDLEnXr254a1",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
-      "source": "5TdXaKb1xnSzfFc0a0SlcW",
       "target": "38uWD5h115pdz278q4rwZW",
       "kind": "similar",
       "weight": 1
@@ -1199,6 +1242,12 @@
     {
       "source": "4oJP24bXA2fbdVmNGNmCtt",
       "target": "5eAWCfyUhZtHHtBdNk56l1",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "6aVjo0xHSiuW5hkasoYSR3",
+      "target": "2UazAtjfzqBF0Nho2awK4z",
       "kind": "similar",
       "weight": 1
     },
@@ -1270,12 +1319,6 @@
     },
     {
       "source": "4lrBMUSk8PiNnCEZfsmPAk",
-      "target": "5yjbUO1Jocui7RKE30zfLT",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "4lrBMUSk8PiNnCEZfsmPAk",
       "target": "38uWD5h115pdz278q4rwZW",
       "kind": "similar",
       "weight": 1
@@ -1309,18 +1352,6 @@
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "similar",
       "weight": 1
-    },
-    {
-      "source": "3OggS6Lzuzojyvd8t8ZAat",
-      "target": "2CgdffHkvt7WJM5IGuaUa3",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "4ZWex7Cr0HbNkpnTZPCcfO",
-      "target": "1pdmhuBAqiOFaFuXRvLoyy",
-      "kind": "similar",
-      "weight": 1
     }
   ],
   "scenes": [
@@ -1330,7 +1361,7 @@
     },
     {
       "id": "s2",
-      "name": "dream pop"
+      "name": "dream pop & chillwave"
     },
     {
       "id": "s3",
@@ -1338,33 +1369,18 @@
     },
     {
       "id": "s4",
-      "name": "stoner & indie rock"
-    },
-    {
-      "id": "s6",
-      "name": "cumbia & tropical"
+      "name": "sludge & doom metal"
     },
     {
       "id": "s7",
-      "name": "jazz & hip hop"
+      "name": "jazz hip hop"
     },
     {
       "id": "s9",
-      "name": "prog & art rock"
+      "name": "art rock & trip hop"
     }
   ],
   "weeks": [
-    {
-      "start": "2026-11-09",
-      "in_scene": 0.41,
-      "spread": 0.52,
-      "one_scene": 0.75,
-      "shares": {
-        "s1": 0.13,
-        "s2": 0.01,
-        "s3": 0.27
-      }
-    },
     {
       "start": "2026-11-16",
       "in_scene": 0.26,
@@ -1411,6 +1427,15 @@
       "one_scene": null,
       "shares": {
         "s1": 0.11
+      }
+    },
+    {
+      "start": "2026-12-14",
+      "in_scene": 0.02,
+      "spread": -0.0,
+      "one_scene": null,
+      "shares": {
+        "s1": 0.02
       }
     }
   ]
