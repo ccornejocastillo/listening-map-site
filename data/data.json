@@ -1,93 +1,62 @@
 {
   "version": 10,
-  "generated_at": "2026-12-20T09:30:43Z",
+  "generated_at": "2026-12-21T16:03:21Z",
   "window": {
-    "start": "2026-12-13T09:30:43Z",
-    "end": "2026-12-20T09:30:43Z"
+    "start": "2026-12-14T16:03:21Z",
+    "end": "2026-12-21T16:03:21Z"
   },
   "batch": {
-    "id": "2026-12-18",
-    "kind": "friday"
+    "id": "2026-12-21",
+    "kind": "monday"
   },
-  "summary": "Your recent listening has revolved around heavy progressive metal, energetic alternative rock, and smooth jazz-infused hip-hop beats.",
+  "summary": "You spent the last week diving into heavy alternative textures and hypnotic stoner grooves, with All Them Witches leading your daily rotation. Heavier progressive elements from past weeks also anchored your listening sessions. You balanced these intense instrumental passages with breezy dream pop and energetic tropical rhythms.",
   "pending": false,
   "recommendations": [
     {
       "type": "heirs",
       "slot": "main",
-      "anchor": "TOOL",
-      "reason": "If you enjoy the heavy, intricate rhythmic grooves and soaring atmospheric vocals of TOOL, Dead Letter Circus delivers a similarly polished, dynamic edge. Their melodic take on progressive alternative metal builds driving guitar work around precise, polyrhythmic percussion.",
+      "anchor": "All Them Witches",
+      "reason": "Since you have been playing heavy blues-infused rock frequently, Elder offers a natural continuation with expansive song structures and fuzz-drenched riffs.",
       "artists": [
         {
-          "artist": "Dead Letter Circus",
-          "artist_id": "3NW2VkBpoHFv327eSuH490",
-          "spotify_url": "https://open.spotify.com/artist/3NW2VkBpoHFv327eSuH490"
-        }
-      ]
-    },
-    {
-      "type": "heirs",
-      "slot": "extra",
-      "anchor": "Pearl Jam",
-      "reason": "Drawing from the raw grit and dramatic vocal delivery of Pearl Jam, Toadies bring a sharp, punchy alternative rock energy. Their guitar-driven sound bridges nineties grunge tension with immediate hook-filled songwriting.",
-      "artists": [
-        {
-          "artist": "Toadies",
-          "artist_id": "2QMMktUMtwMSwUZATX1cRO",
-          "spotify_url": "https://open.spotify.com/artist/2QMMktUMtwMSwUZATX1cRO"
+          "artist": "Elder",
+          "artist_id": "1687IqXRdWmbRshgn194tT",
+          "spotify_url": "https://open.spotify.com/artist/1687IqXRdWmbRshgn194tT"
         }
       ]
     },
     {
       "type": "roots",
       "slot": "extra",
-      "anchor": "Pink Floyd",
-      "reason": "If you appreciate the lush, atmospheric orchestration and expansive arrangements of Pink Floyd, Arthur Verocai offers a completely different sonic world through 1970s Brazilian psych-folk and jazz-samba. His self-titled masterwork layers rich strings and warm acoustic guitars into cinematic soundscapes.",
+      "anchor": "Men I Trust",
+      "reason": "Stepping away from your heaviest rotation, this classic sample-based electronic project shares the smooth, dreamy fluidity found in your favorite indie pop tracks.",
       "artists": [
         {
-          "artist": "Arthur Verocai",
-          "artist_id": "1tP3R35TdPW8BMwmTPOoVZ",
-          "spotify_url": "https://open.spotify.com/artist/1tP3R35TdPW8BMwmTPOoVZ"
+          "artist": "The Avalanches",
+          "artist_id": "3C8RpaI3Go0yFF9whvKoED",
+          "spotify_url": "https://open.spotify.com/artist/3C8RpaI3Go0yFF9whvKoED"
+        }
+      ]
+    },
+    {
+      "type": "roots",
+      "slot": "extra",
+      "anchor": "Como Asesinar a Felipes",
+      "reason": "Moving completely away from metal and rock, you can explore the rich acoustic textures and historic Cuban arrangements that share a deep rhythmic kinship with Latin American phrasing.",
+      "artists": [
+        {
+          "artist": "Buena Vista Social Club",
+          "artist_id": "11kBu957KTYoAltZHDm8gW",
+          "spotify_url": "https://open.spotify.com/artist/11kBu957KTYoAltZHDm8gW"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-21",
+  "next_batch": "2026-12-28",
   "graph": {
-    "start": "2026-11-02",
-    "today": "2026-12-20",
+    "start": "2026-11-09",
+    "today": "2026-12-21",
     "weeks": [
-      {
-        "start": "2026-11-02",
-        "weight": 3,
-        "top": [
-          {
-            "artist": "Soen",
-            "weight": 2,
-            "favorite": true
-          },
-          {
-            "artist": "Men I Trust",
-            "weight": 2,
-            "favorite": true
-          },
-          {
-            "artist": "Pearl Jam",
-            "weight": 2,
-            "favorite": true
-          },
-          {
-            "artist": "King Crimson",
-            "weight": 2,
-            "favorite": false
-          },
-          {
-            "artist": "Radiohead",
-            "weight": 2,
-            "favorite": true
-          }
-        ]
-      },
       {
         "start": "2026-11-09",
         "weight": 3,
@@ -268,6 +237,11 @@
             "favorite": false
           }
         ]
+      },
+      {
+        "start": "2026-12-21",
+        "weight": 0,
+        "top": []
       }
     ],
     "branches": [
@@ -298,20 +272,6 @@
         "created": "2026-10-22",
         "end": "2026-12-01",
         "status": "tried"
-      },
-      {
-        "type": "discovery",
-        "slot": "extra",
-        "artists": [
-          {
-            "name": "Fazerdaze",
-            "played": true,
-            "last_played": "2026-11-03"
-          }
-        ],
-        "created": "2026-10-22",
-        "end": "2026-11-03",
-        "status": "merged"
       },
       {
         "type": "path",
@@ -387,20 +347,6 @@
         "created": "2026-10-29",
         "end": "2026-11-17",
         "status": "paused"
-      },
-      {
-        "type": "heirs",
-        "slot": "extra",
-        "artists": [
-          {
-            "name": "Soen",
-            "played": true,
-            "last_played": "2026-12-06"
-          }
-        ],
-        "created": "2026-10-29",
-        "end": "2026-11-06",
-        "status": "merged"
       },
       {
         "type": "roots",
@@ -1169,6 +1115,48 @@
           }
         ],
         "created": "2026-12-18",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Elder",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-21",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "The Avalanches",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-21",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "roots",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Buena Vista Social Club",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-21",
         "end": null,
         "status": "open"
       }

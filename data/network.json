@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T09:30:42Z",
+  "generated_at": "2026-12-21T16:03:19Z",
   "nodes": [
     {
       "id": "6MxyNXnnmwQwdW2PD0gXYO",
@@ -8,14 +8,6 @@
       "kind": "yours",
       "weight": 3,
       "favorite": true
-    },
-    {
-      "id": "06Q5VlSAku57lFzyME3HrM",
-      "name": "Ke Personajes",
-      "kind": "yours",
-      "weight": 3,
-      "favorite": false,
-      "scene": "s6"
     },
     {
       "id": "29Wmfm1CojrjQ3aQP0FI65",
@@ -209,6 +201,14 @@
       "favorite": true
     },
     {
+      "id": "6aVjo0xHSiuW5hkasoYSR3",
+      "name": "Melvins",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false,
+      "scene": "s4"
+    },
+    {
       "id": "3zmfs9cQwzJl575W1ZYXeT",
       "name": "Men I Trust",
       "kind": "yours",
@@ -381,14 +381,6 @@
       "scene": "s9"
     },
     {
-      "id": "6aVjo0xHSiuW5hkasoYSR3",
-      "name": "Melvins",
-      "kind": "rec",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s4"
-    },
-    {
       "id": "5NXHXK6hOCotCF8lvGM1I0",
       "name": "Porcupine Tree",
       "kind": "rec",
@@ -438,11 +430,6 @@
     }
   ],
   "edges": [
-    {
-      "source": "64tNsm6TnZe2zpcMVMOoHL",
-      "target": "6aVjo0xHSiuW5hkasoYSR3",
-      "kind": "anchor"
-    },
     {
       "source": "6aVjo0xHSiuW5hkasoYSR3",
       "target": "5M52tdBnJaKSvOpJGz8mfZ",
@@ -545,19 +532,7 @@
     },
     {
       "source": "0k17h0D3J5VfsdmQ1iZtE9",
-      "target": "1w5Kfo2jwwIPruYS2UWh56",
-      "kind": "together",
-      "weight": 1
-    },
-    {
-      "source": "0k17h0D3J5VfsdmQ1iZtE9",
       "target": "5xUf6j4upBrXZPg6AI4MRK",
-      "kind": "together",
-      "weight": 2
-    },
-    {
-      "source": "17WostYl0Ep0nyJmA0m2ds",
-      "target": "1w5Kfo2jwwIPruYS2UWh56",
       "kind": "together",
       "weight": 1
     },
@@ -565,7 +540,7 @@
       "source": "17WostYl0Ep0nyJmA0m2ds",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "together",
-      "weight": 2
+      "weight": 1
     },
     {
       "source": "17WostYl0Ep0nyJmA0m2ds",
@@ -586,26 +561,14 @@
       "weight": 1
     },
     {
-      "source": "17WostYl0Ep0nyJmA0m2ds",
-      "target": "5xUf6j4upBrXZPg6AI4MRK",
-      "kind": "together",
-      "weight": 1
-    },
-    {
       "source": "1w5Kfo2jwwIPruYS2UWh56",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "together",
-      "weight": 2
+      "weight": 1
     },
     {
       "source": "2yEwvVSSSUkcLeSTNyHKh8",
       "target": "3zmfs9cQwzJl575W1ZYXeT",
-      "kind": "together",
-      "weight": 1
-    },
-    {
-      "source": "2yEwvVSSSUkcLeSTNyHKh8",
-      "target": "5xUf6j4upBrXZPg6AI4MRK",
       "kind": "together",
       "weight": 1
     },
@@ -678,12 +641,6 @@
     {
       "source": "4DFhHyjvGYa9wxdHUjtDkc",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "1dJfjAj2mnpKrGm8ldBjNG",
-      "target": "06Q5VlSAku57lFzyME3HrM",
       "kind": "similar",
       "weight": 2
     },
@@ -944,12 +901,6 @@
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "similar",
       "weight": 1
-    },
-    {
-      "source": "06Q5VlSAku57lFzyME3HrM",
-      "target": "0ZCO8oVkMj897cKgFH7fRW",
-      "kind": "similar",
-      "weight": 2
     },
     {
       "source": "7M1FPw29m5FbicYzS2xdpi",
