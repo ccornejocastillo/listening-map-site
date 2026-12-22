@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T17:25:47Z",
+  "generated_at": "2026-12-22T10:25:06Z",
   "nodes": [
     {
       "id": "6MxyNXnnmwQwdW2PD0gXYO",
@@ -10,6 +10,14 @@
       "favorite": true
     },
     {
+      "id": "0k17h0D3J5VfsdmQ1iZtE9",
+      "name": "Pink Floyd",
+      "kind": "yours",
+      "weight": 3,
+      "favorite": true,
+      "scene": "s9"
+    },
+    {
       "id": "29Wmfm1CojrjQ3aQP0FI65",
       "name": "All Them Witches",
       "kind": "yours",
@@ -17,11 +25,27 @@
       "favorite": false
     },
     {
+      "id": "17WostYl0Ep0nyJmA0m2ds",
+      "name": "Como Asesinar a Felipes",
+      "kind": "yours",
+      "weight": 2,
+      "favorite": true,
+      "scene": "s7"
+    },
+    {
       "id": "1Qp56T7n950O3EGMsSl81D",
       "name": "Ghost",
       "kind": "yours",
       "weight": 2,
       "favorite": true
+    },
+    {
+      "id": "6CLbqb5cObaXRBi4qvcKmO",
+      "name": "Gnome",
+      "kind": "yours",
+      "weight": 2,
+      "favorite": false,
+      "scene": "s4"
     },
     {
       "id": "5H88ECGf9hb6CqElLAKgld",
@@ -45,14 +69,6 @@
       "favorite": false
     },
     {
-      "id": "0k17h0D3J5VfsdmQ1iZtE9",
-      "name": "Pink Floyd",
-      "kind": "yours",
-      "weight": 2,
-      "favorite": true,
-      "scene": "s9"
-    },
-    {
       "id": "2yEwvVSSSUkcLeSTNyHKh8",
       "name": "TOOL",
       "kind": "yours",
@@ -67,13 +83,6 @@
       "weight": 1,
       "favorite": true,
       "scene": "s1"
-    },
-    {
-      "id": "1dJfjAj2mnpKrGm8ldBjNG",
-      "name": "Agrupación Marilyn",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": false
     },
     {
       "id": "64tNsm6TnZe2zpcMVMOoHL",
@@ -98,14 +107,6 @@
       "weight": 1,
       "favorite": true,
       "scene": "s3"
-    },
-    {
-      "id": "17WostYl0Ep0nyJmA0m2ds",
-      "name": "Como Asesinar a Felipes",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": true,
-      "scene": "s7"
     },
     {
       "id": "3OggS6Lzuzojyvd8t8ZAat",
@@ -137,14 +138,6 @@
       "favorite": true
     },
     {
-      "id": "6CLbqb5cObaXRBi4qvcKmO",
-      "name": "Gnome",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s4"
-    },
-    {
       "id": "2CgdffHkvt7WJM5IGuaUa3",
       "name": "González y los Asistentes",
       "kind": "yours",
@@ -172,13 +165,6 @@
       "kind": "yours",
       "weight": 1,
       "favorite": true
-    },
-    {
-      "id": "0ZCO8oVkMj897cKgFH7fRW",
-      "name": "Los Ángeles Azules",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": false
     },
     {
       "id": "0T7JQxpy1Li93vLNirbv0Z",
@@ -520,12 +506,6 @@
       "kind": "anchor"
     },
     {
-      "source": "0k17h0D3J5VfsdmQ1iZtE9",
-      "target": "5xUf6j4upBrXZPg6AI4MRK",
-      "kind": "together",
-      "weight": 1
-    },
-    {
       "source": "17WostYl0Ep0nyJmA0m2ds",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "together",
@@ -546,12 +526,6 @@
     {
       "source": "17WostYl0Ep0nyJmA0m2ds",
       "target": "5eAWCfyUhZtHHtBdNk56l1",
-      "kind": "together",
-      "weight": 1
-    },
-    {
-      "source": "1w5Kfo2jwwIPruYS2UWh56",
-      "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "together",
       "weight": 1
     },
@@ -630,12 +604,6 @@
     {
       "source": "4DFhHyjvGYa9wxdHUjtDkc",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "1dJfjAj2mnpKrGm8ldBjNG",
-      "target": "0ZCO8oVkMj897cKgFH7fRW",
       "kind": "similar",
       "weight": 2
     },
