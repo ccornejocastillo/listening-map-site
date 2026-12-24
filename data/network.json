@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T10:20:02Z",
+  "generated_at": "2026-12-24T10:35:41Z",
   "nodes": [
     {
       "id": "6MxyNXnnmwQwdW2PD0gXYO",
@@ -10,19 +10,19 @@
       "favorite": true
     },
     {
-      "id": "0k17h0D3J5VfsdmQ1iZtE9",
-      "name": "Pink Floyd",
+      "id": "1w5Kfo2jwwIPruYS2UWh56",
+      "name": "Pearl Jam",
       "kind": "yours",
       "weight": 3,
       "favorite": true,
-      "scene": "s9"
+      "scene": "s3"
     },
     {
-      "id": "29Wmfm1CojrjQ3aQP0FI65",
-      "name": "All Them Witches",
+      "id": "38uWD5h115pdz278q4rwZW",
+      "name": "Soen",
       "kind": "yours",
-      "weight": 2,
-      "favorite": false
+      "weight": 3,
+      "favorite": true
     },
     {
       "id": "17WostYl0Ep0nyJmA0m2ds",
@@ -33,47 +33,42 @@
       "scene": "s7"
     },
     {
-      "id": "01WjpKiWVNurV5hjIadB8C",
-      "name": "Filter",
+      "id": "5MsYlytV6rgcW1BB261xBS",
+      "name": "Dope Smoker",
       "kind": "yours",
       "weight": 2,
       "favorite": false
     },
     {
-      "id": "1Qp56T7n950O3EGMsSl81D",
-      "name": "Ghost",
+      "id": "2CgdffHkvt7WJM5IGuaUa3",
+      "name": "González y los Asistentes",
       "kind": "yours",
       "weight": 2,
       "favorite": true
     },
     {
-      "id": "6CLbqb5cObaXRBi4qvcKmO",
-      "name": "Gnome",
+      "id": "6aVjo0xHSiuW5hkasoYSR3",
+      "name": "Melvins",
       "kind": "yours",
       "weight": 2,
       "favorite": false,
       "scene": "s4"
     },
     {
-      "id": "5H88ECGf9hb6CqElLAKgld",
-      "name": "Hesse Kassel",
+      "id": "3zmfs9cQwzJl575W1ZYXeT",
+      "name": "Men I Trust",
       "kind": "yours",
       "weight": 2,
-      "favorite": false
+      "favorite": true,
+      "scene": "s2"
     },
     {
-      "id": "1pdmhuBAqiOFaFuXRvLoyy",
-      "name": "Macha Y El Bloque Depresivo",
+      "id": "4Z8W4fKeB5YxbusRsdQVPb",
+      "name": "Radiohead",
       "kind": "yours",
       "weight": 2,
-      "favorite": false
-    },
-    {
-      "id": "0AuV5O3Wvfqzxnd1uhzudb",
-      "name": "Maria y los Templos",
-      "kind": "yours",
-      "weight": 2,
-      "favorite": false
+      "favorite": true,
+      "scene": "s9"
     },
     {
       "id": "2yEwvVSSSUkcLeSTNyHKh8",
@@ -82,6 +77,13 @@
       "weight": 2,
       "favorite": true,
       "scene": "s1"
+    },
+    {
+      "id": "3lzTKwFsOqxtp5cLJ2qbSD",
+      "name": "Tokyo Tea Room",
+      "kind": "yours",
+      "weight": 2,
+      "favorite": false
     },
     {
       "id": "4DFhHyjvGYa9wxdHUjtDkc",
@@ -100,6 +102,13 @@
       "scene": "s3"
     },
     {
+      "id": "29Wmfm1CojrjQ3aQP0FI65",
+      "name": "All Them Witches",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
+    },
+    {
       "id": "4DWX7u8BV0vZIQSpJQQDWU",
       "name": "Alter Bridge",
       "kind": "yours",
@@ -116,8 +125,16 @@
       "scene": "s3"
     },
     {
-      "id": "3OggS6Lzuzojyvd8t8ZAat",
-      "name": "Congelador",
+      "id": "5M52tdBnJaKSvOpJGz8mfZ",
+      "name": "Black Sabbath",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false,
+      "scene": "s4"
+    },
+    {
+      "id": "5PbpKlxQE0Ktl5lcNABoFf",
+      "name": "Car Seat Headrest",
       "kind": "yours",
       "weight": 1,
       "favorite": false
@@ -129,6 +146,13 @@
       "weight": 1,
       "favorite": true,
       "scene": "s3"
+    },
+    {
+      "id": "3zdrl0FdJvv4MC97zk8Qmo",
+      "name": "Cámara Chilena de la Destrucción",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
     },
     {
       "id": "5rLsN2LxYaEPLa1N7I2mPB",
@@ -145,11 +169,46 @@
       "favorite": true
     },
     {
-      "id": "2CgdffHkvt7WJM5IGuaUa3",
-      "name": "González y los Asistentes",
+      "id": "2awB7Ol181cocZcLLNBBAh",
+      "name": "Fazerdaze",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
+    },
+    {
+      "id": "01WjpKiWVNurV5hjIadB8C",
+      "name": "Filter",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
+    },
+    {
+      "id": "7jy3rLJdDQY21OgRLCZ9sD",
+      "name": "Foo Fighters",
       "kind": "yours",
       "weight": 1,
       "favorite": true
+    },
+    {
+      "id": "1Qp56T7n950O3EGMsSl81D",
+      "name": "Ghost",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": true
+    },
+    {
+      "id": "1QOmebWGB6FdFtW7Bo3F0W",
+      "name": "Gustavo Cerati",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
+    },
+    {
+      "id": "5H88ECGf9hb6CqElLAKgld",
+      "name": "Hesse Kassel",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
     },
     {
       "id": "4ZWex7Cr0HbNkpnTZPCcfO",
@@ -157,6 +216,13 @@
       "kind": "yours",
       "weight": 1,
       "favorite": true
+    },
+    {
+      "id": "06Q5VlSAku57lFzyME3HrM",
+      "name": "Ke Personajes",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
     },
     {
       "id": "4XbPmAuePPr3JhIoN6WNGP",
@@ -174,12 +240,26 @@
       "favorite": true
     },
     {
+      "id": "1pdmhuBAqiOFaFuXRvLoyy",
+      "name": "Macha Y El Bloque Depresivo",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
+    },
+    {
       "id": "0T7JQxpy1Li93vLNirbv0Z",
       "name": "Mad Season",
       "kind": "yours",
       "weight": 1,
       "favorite": true,
       "scene": "s3"
+    },
+    {
+      "id": "0AuV5O3Wvfqzxnd1uhzudb",
+      "name": "Maria y los Templos",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
     },
     {
       "id": "4oJP24bXA2fbdVmNGNmCtt",
@@ -189,43 +269,19 @@
       "favorite": true
     },
     {
-      "id": "6aVjo0xHSiuW5hkasoYSR3",
-      "name": "Melvins",
+      "id": "27Owkm4TGlMqb0BqaEt3PW",
+      "name": "Molotov",
       "kind": "yours",
       "weight": 1,
-      "favorite": false,
-      "scene": "s4"
+      "favorite": false
     },
     {
-      "id": "3zmfs9cQwzJl575W1ZYXeT",
-      "name": "Men I Trust",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": true,
-      "scene": "s2"
-    },
-    {
-      "id": "1w5Kfo2jwwIPruYS2UWh56",
-      "name": "Pearl Jam",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": true,
-      "scene": "s3"
-    },
-    {
-      "id": "4Z8W4fKeB5YxbusRsdQVPb",
-      "name": "Radiohead",
+      "id": "0k17h0D3J5VfsdmQ1iZtE9",
+      "name": "Pink Floyd",
       "kind": "yours",
       "weight": 1,
       "favorite": true,
       "scene": "s9"
-    },
-    {
-      "id": "38uWD5h115pdz278q4rwZW",
-      "name": "Soen",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": true
     },
     {
       "id": "5xUf6j4upBrXZPg6AI4MRK",
@@ -234,13 +290,6 @@
       "weight": 1,
       "favorite": true,
       "scene": "s3"
-    },
-    {
-      "id": "7e8m8odnrGWfIc8Umasikb",
-      "name": "Starlace",
-      "kind": "yours",
-      "weight": 1,
-      "favorite": false
     },
     {
       "id": "5eAWCfyUhZtHHtBdNk56l1",
@@ -266,25 +315,10 @@
       "scene": "s3"
     },
     {
-      "id": "5TdXaKb1xnSzfFc0a0SlcW",
-      "name": "Lucid Planet",
-      "kind": "rec",
-      "weight": 2,
-      "favorite": false,
-      "scene": "s1"
-    },
-    {
-      "id": "4lrBMUSk8PiNnCEZfsmPAk",
-      "name": "The Pineapple Thief",
-      "kind": "rec",
-      "weight": 2,
-      "favorite": false
-    },
-    {
-      "id": "7hUmeNCy16IbVdufW26t2H",
-      "name": "Vulkan",
-      "kind": "rec",
-      "weight": 2,
+      "id": "6uNoywBI6pGJedmCrlM7Eo",
+      "name": "teodioteodio",
+      "kind": "yours",
+      "weight": 1,
       "favorite": false
     },
     {
@@ -309,14 +343,6 @@
       "kind": "rec",
       "weight": 1,
       "favorite": false
-    },
-    {
-      "id": "5M52tdBnJaKSvOpJGz8mfZ",
-      "name": "Black Sabbath",
-      "kind": "rec",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s4"
     },
     {
       "id": "3NW2VkBpoHFv327eSuH490",
@@ -355,6 +381,14 @@
       "kind": "rec",
       "weight": 1,
       "favorite": false
+    },
+    {
+      "id": "5TdXaKb1xnSzfFc0a0SlcW",
+      "name": "Lucid Planet",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false,
+      "scene": "s1"
     },
     {
       "id": "6FXMGgJwohJLUSr5nVlf9X",
@@ -403,6 +437,20 @@
       "scene": "s3"
     },
     {
+      "id": "4lrBMUSk8PiNnCEZfsmPAk",
+      "name": "The Pineapple Thief",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false
+    },
+    {
+      "id": "7hUmeNCy16IbVdufW26t2H",
+      "name": "Vulkan",
+      "kind": "rec",
+      "weight": 1,
+      "favorite": false
+    },
+    {
       "id": "4tPyCwWrsvZ8OKYl7QRavL",
       "name": "Yumi Zouma",
       "kind": "rec",
@@ -412,16 +460,6 @@
     }
   ],
   "edges": [
-    {
-      "source": "6aVjo0xHSiuW5hkasoYSR3",
-      "target": "5M52tdBnJaKSvOpJGz8mfZ",
-      "kind": "anchor"
-    },
-    {
-      "source": "2yEwvVSSSUkcLeSTNyHKh8",
-      "target": "38uWD5h115pdz278q4rwZW",
-      "kind": "anchor"
-    },
     {
       "source": "2yEwvVSSSUkcLeSTNyHKh8",
       "target": "7M1FPw29m5FbicYzS2xdpi",
@@ -676,6 +714,12 @@
     },
     {
       "source": "4DWX7u8BV0vZIQSpJQQDWU",
+      "target": "7jy3rLJdDQY21OgRLCZ9sD",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "4DWX7u8BV0vZIQSpJQQDWU",
       "target": "1w5Kfo2jwwIPruYS2UWh56",
       "kind": "similar",
       "weight": 1
@@ -701,6 +745,12 @@
     {
       "source": "2ziB7fzrXBoh1HUPS6sVFn",
       "target": "43sZBwHjahUvgbx1WNIkIz",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "2ziB7fzrXBoh1HUPS6sVFn",
+      "target": "7jy3rLJdDQY21OgRLCZ9sD",
       "kind": "similar",
       "weight": 1
     },
@@ -736,6 +786,12 @@
     },
     {
       "source": "56ZTgzPBDge0OvCGgMO3OY",
+      "target": "2awB7Ol181cocZcLLNBBAh",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "56ZTgzPBDge0OvCGgMO3OY",
       "target": "3zmfs9cQwzJl575W1ZYXeT",
       "kind": "similar",
       "weight": 1
@@ -748,13 +804,31 @@
     },
     {
       "source": "56ZTgzPBDge0OvCGgMO3OY",
+      "target": "3lzTKwFsOqxtp5cLJ2qbSD",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "56ZTgzPBDge0OvCGgMO3OY",
       "target": "4tPyCwWrsvZ8OKYl7QRavL",
       "kind": "similar",
       "weight": 1
     },
     {
+      "source": "6MxyNXnnmwQwdW2PD0gXYO",
+      "target": "27Owkm4TGlMqb0BqaEt3PW",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
       "source": "3j7kmtxJ0aptdHr9ZCnEkp",
       "target": "5rLsN2LxYaEPLa1N7I2mPB",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "5M52tdBnJaKSvOpJGz8mfZ",
+      "target": "5MsYlytV6rgcW1BB261xBS",
       "kind": "similar",
       "weight": 2
     },
@@ -796,6 +870,12 @@
     },
     {
       "source": "43sZBwHjahUvgbx1WNIkIz",
+      "target": "7jy3rLJdDQY21OgRLCZ9sD",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "43sZBwHjahUvgbx1WNIkIz",
       "target": "1w5Kfo2jwwIPruYS2UWh56",
       "kind": "similar",
       "weight": 1
@@ -813,8 +893,56 @@
       "weight": 1
     },
     {
+      "source": "5MsYlytV6rgcW1BB261xBS",
+      "target": "6aVjo0xHSiuW5hkasoYSR3",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "5rLsN2LxYaEPLa1N7I2mPB",
+      "target": "5PbpKlxQE0Ktl5lcNABoFf",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
       "source": "6GbCJZrI318Ybm8mY36Of5",
       "target": "5eAWCfyUhZtHHtBdNk56l1",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "2awB7Ol181cocZcLLNBBAh",
+      "target": "3lzTKwFsOqxtp5cLJ2qbSD",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "2awB7Ol181cocZcLLNBBAh",
+      "target": "4tPyCwWrsvZ8OKYl7QRavL",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "7jy3rLJdDQY21OgRLCZ9sD",
+      "target": "64tNsm6TnZe2zpcMVMOoHL",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "7jy3rLJdDQY21OgRLCZ9sD",
+      "target": "1w5Kfo2jwwIPruYS2UWh56",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "7jy3rLJdDQY21OgRLCZ9sD",
+      "target": "5xUf6j4upBrXZPg6AI4MRK",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "7jy3rLJdDQY21OgRLCZ9sD",
+      "target": "2UazAtjfzqBF0Nho2awK4z",
       "kind": "similar",
       "weight": 1
     },
@@ -952,9 +1080,27 @@
     },
     {
       "source": "3zmfs9cQwzJl575W1ZYXeT",
+      "target": "2awB7Ol181cocZcLLNBBAh",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "3zmfs9cQwzJl575W1ZYXeT",
+      "target": "3lzTKwFsOqxtp5cLJ2qbSD",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "3zmfs9cQwzJl575W1ZYXeT",
       "target": "4tPyCwWrsvZ8OKYl7QRavL",
       "kind": "similar",
       "weight": 2
+    },
+    {
+      "source": "27Owkm4TGlMqb0BqaEt3PW",
+      "target": "5eAWCfyUhZtHHtBdNk56l1",
+      "kind": "similar",
+      "weight": 1
     },
     {
       "source": "1w5Kfo2jwwIPruYS2UWh56",
@@ -1078,6 +1224,12 @@
     },
     {
       "source": "5INjqkS1o8h1imAzPqGZBb",
+      "target": "2awB7Ol181cocZcLLNBBAh",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5INjqkS1o8h1imAzPqGZBb",
       "target": "4Z8W4fKeB5YxbusRsdQVPb",
       "kind": "similar",
       "weight": 1
@@ -1109,6 +1261,12 @@
     {
       "source": "7hUmeNCy16IbVdufW26t2H",
       "target": "6rX8AFY10dsJkJsv23Z9Um",
+      "kind": "similar",
+      "weight": 2
+    },
+    {
+      "source": "4tPyCwWrsvZ8OKYl7QRavL",
+      "target": "3lzTKwFsOqxtp5cLJ2qbSD",
       "kind": "similar",
       "weight": 2
     },
@@ -1150,12 +1308,6 @@
     },
     {
       "source": "5M52tdBnJaKSvOpJGz8mfZ",
-      "target": "6CLbqb5cObaXRBi4qvcKmO",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
-      "source": "5M52tdBnJaKSvOpJGz8mfZ",
       "target": "2yEwvVSSSUkcLeSTNyHKh8",
       "kind": "similar",
       "weight": 1
@@ -1191,8 +1343,8 @@
       "weight": 1
     },
     {
-      "source": "6CLbqb5cObaXRBi4qvcKmO",
-      "target": "6aVjo0xHSiuW5hkasoYSR3",
+      "source": "6XyY86QOPPrYVGvF9ch6wz",
+      "target": "27Owkm4TGlMqb0BqaEt3PW",
       "kind": "similar",
       "weight": 1
     },
@@ -1277,6 +1429,12 @@
     {
       "source": "5INjqkS1o8h1imAzPqGZBb",
       "target": "3zmfs9cQwzJl575W1ZYXeT",
+      "kind": "similar",
+      "weight": 1
+    },
+    {
+      "source": "5INjqkS1o8h1imAzPqGZBb",
+      "target": "3lzTKwFsOqxtp5cLJ2qbSD",
       "kind": "similar",
       "weight": 1
     },

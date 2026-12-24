@@ -1,9 +1,9 @@
 {
   "version": 10,
-  "generated_at": "2026-12-23T10:20:04Z",
+  "generated_at": "2026-12-24T10:35:43Z",
   "window": {
-    "start": "2026-12-16T10:20:04Z",
-    "end": "2026-12-23T10:20:04Z"
+    "start": "2026-12-17T10:35:43Z",
+    "end": "2026-12-24T10:35:43Z"
   },
   "batch": {
     "id": "2026-12-21",
@@ -55,7 +55,7 @@
   "next_batch": "2026-12-28",
   "graph": {
     "start": "2026-11-09",
-    "today": "2026-12-23",
+    "today": "2026-12-24",
     "weeks": [
       {
         "start": "2026-11-09",
@@ -198,7 +198,7 @@
           {
             "artist": "SIAMES",
             "weight": 1,
-            "favorite": true
+            "favorite": false
           },
           {
             "artist": "System Of A Down",
@@ -248,14 +248,24 @@
             "favorite": false
           },
           {
-            "artist": "Dead Letter Circus",
-            "weight": 2,
+            "artist": "Gustavo Cerati",
+            "weight": 3,
             "favorite": false
           },
           {
             "artist": "Deadly Apples",
-            "weight": 2,
+            "weight": 1,
             "favorite": false
+          },
+          {
+            "artist": "Dead Letter Circus",
+            "weight": 1,
+            "favorite": false
+          },
+          {
+            "artist": "Faith No More",
+            "weight": 1,
+            "favorite": true
           }
         ]
       }
@@ -711,8 +721,8 @@
           }
         ],
         "created": "2026-11-25",
-        "end": null,
-        "status": "second look"
+        "end": "2026-12-24",
+        "status": "paused"
       },
       {
         "type": "heirs",
@@ -880,7 +890,7 @@
         ],
         "created": "2026-12-07",
         "end": null,
-        "status": "open"
+        "status": "second look"
       },
       {
         "type": "heirs",
@@ -922,7 +932,7 @@
         ],
         "created": "2026-12-09",
         "end": null,
-        "status": "open"
+        "status": "second look"
       },
       {
         "type": "roots",
