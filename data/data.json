@@ -1,93 +1,76 @@
 {
   "version": 10,
-  "generated_at": "2026-12-27T10:27:52Z",
+  "generated_at": "2026-12-28T11:49:16Z",
   "window": {
-    "start": "2026-12-20T10:27:52Z",
-    "end": "2026-12-27T10:27:52Z"
+    "start": "2026-12-21T11:49:16Z",
+    "end": "2026-12-28T11:49:16Z"
   },
   "batch": {
-    "id": "2026-12-21",
+    "id": "2026-12-28",
     "kind": "monday"
   },
-  "summary": "You spent the last week diving into heavy alternative textures and hypnotic stoner grooves, with All Them Witches leading your daily rotation. Heavier progressive elements from past weeks also anchored your listening sessions. You balanced these intense instrumental passages with breezy dream pop and energetic tropical rhythms.",
+  "summary": "Your listening over the past week was driven by melodic alternative rock paired with expressive Latin rock songs. You also took time for heavy progressive riffs and eclectic art rock textures.",
   "pending": false,
   "recommendations": [
     {
       "type": "heirs",
       "slot": "main",
-      "anchor": "All Them Witches",
-      "reason": "Since you have been playing heavy blues-infused rock frequently, Elder offers a natural continuation with expansive song structures and fuzz-drenched riffs.",
+      "anchor": "TOOL",
+      "reason": "If you enjoy the precise, heavy guitar work and driving dynamic shifts of TOOL, Chevelle delivers a punchy alternative metal sound built on memorable hooks and muscular riffs.",
       "artists": [
         {
-          "artist": "Elder",
-          "artist_id": "1687IqXRdWmbRshgn194tT",
-          "spotify_url": "https://open.spotify.com/artist/1687IqXRdWmbRshgn194tT"
+          "artist": "Chevelle",
+          "artist_id": "56dO9zeHKuU5Gvfc2kxHNw",
+          "spotify_url": "https://open.spotify.com/artist/56dO9zeHKuU5Gvfc2kxHNw"
         }
       ]
     },
     {
-      "type": "roots",
-      "slot": "extra",
-      "anchor": "Men I Trust",
-      "reason": "Stepping away from your heaviest rotation, this classic sample-based electronic project shares the smooth, dreamy fluidity found in your favorite indie pop tracks.",
+      "type": "discovery",
+      "slot": "optional",
+      "anchor": "System Of A Down",
+      "reason": "System Of A Down's heavy groove and sudden shifts led you here, but Deftones channel that same alternative metal weight into immersive, dreamlike textures. Their sound offers a sensual, atmospheric contrast to raw aggression without losing any sonic crush.",
       "artists": [
         {
-          "artist": "The Avalanches",
-          "artist_id": "3C8RpaI3Go0yFF9whvKoED",
-          "spotify_url": "https://open.spotify.com/artist/3C8RpaI3Go0yFF9whvKoED"
+          "artist": "Deftones",
+          "artist_id": "6Ghvu1VvMGScGpOUJBAHNH",
+          "spotify_url": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH"
+        }
+      ],
+      "second_look": true
+    },
+    {
+      "type": "discovery",
+      "slot": "extra",
+      "anchor": "Alice In Chains",
+      "reason": "Connecting to the heavy fuzz and melodic angst of Alice In Chains, Hum pairs heavy alternative riffs with spacious, space-rock textures and dreamy vocal melodies.",
+      "artists": [
+        {
+          "artist": "Hum",
+          "artist_id": "6sM2JCBjZprP7JLMTZZSxX",
+          "spotify_url": "https://open.spotify.com/artist/6sM2JCBjZprP7JLMTZZSxX"
         }
       ]
     },
     {
-      "type": "roots",
+      "type": "discovery",
       "slot": "extra",
-      "anchor": "Como Asesinar a Felipes",
-      "reason": "Moving completely away from metal and rock, you can explore the rich acoustic textures and historic Cuban arrangements that share a deep rhythmic kinship with Latin American phrasing.",
+      "anchor": "Bersuit Vergarabat",
+      "reason": "Shared with the theatrical and genre-bending spirit of Bersuit Vergarabat, Mexican group Café Tacvba moves into vibrant Latin alternative fusion, blending folk rhythms, punk energy, and electronic pop.",
       "artists": [
         {
-          "artist": "Buena Vista Social Club",
-          "artist_id": "11kBu957KTYoAltZHDm8gW",
-          "spotify_url": "https://open.spotify.com/artist/11kBu957KTYoAltZHDm8gW"
+          "artist": "Café Tacvba",
+          "artist_id": "09xj0S68Y1OU1vHMCZAIvz",
+          "spotify_url": "https://open.spotify.com/artist/09xj0S68Y1OU1vHMCZAIvz"
         }
       ]
     }
   ],
-  "next_batch": "2026-12-28",
+  "next_batch": "2027-01-04",
   "graph": {
-    "start": "2026-11-09",
-    "today": "2026-12-27",
+    "start": "2026-11-16",
+    "today": "2026-12-28",
     "weeks": [
-      {
-        "start": "2026-11-09",
-        "weight": 3,
-        "top": [
-          {
-            "artist": "Pearl Jam",
-            "weight": 2,
-            "favorite": true
-          },
-          {
-            "artist": "Cámara Chilena de la Destrucción",
-            "weight": 2,
-            "favorite": false
-          },
-          {
-            "artist": "TOOL",
-            "weight": 1,
-            "favorite": true
-          },
-          {
-            "artist": "teodioteodio",
-            "weight": 1,
-            "favorite": false
-          },
-          {
-            "artist": "Molotov",
-            "weight": 1,
-            "favorite": false
-          }
-        ]
-      },
       {
         "start": "2026-11-16",
         "weight": 3,
@@ -121,7 +104,7 @@
       },
       {
         "start": "2026-11-23",
-        "weight": 1,
+        "weight": 2,
         "top": [
           {
             "artist": "Pink Floyd",
@@ -268,6 +251,11 @@
             "favorite": true
           }
         ]
+      },
+      {
+        "start": "2026-12-28",
+        "weight": 0,
+        "top": []
       }
     ],
     "branches": [
@@ -331,20 +319,6 @@
         "created": "2026-10-26",
         "end": "2026-11-23",
         "status": "tried"
-      },
-      {
-        "type": "discovery",
-        "slot": "extra",
-        "artists": [
-          {
-            "name": "Alvvays",
-            "played": false,
-            "last_played": null
-          }
-        ],
-        "created": "2026-10-26",
-        "end": "2026-11-12",
-        "status": "paused"
       },
       {
         "type": "roots",
@@ -1183,6 +1157,48 @@
           }
         ],
         "created": "2026-12-21",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "heirs",
+        "slot": "main",
+        "artists": [
+          {
+            "name": "Chevelle",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-28",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Hum",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-28",
+        "end": null,
+        "status": "open"
+      },
+      {
+        "type": "discovery",
+        "slot": "extra",
+        "artists": [
+          {
+            "name": "Café Tacvba",
+            "played": false,
+            "last_played": null
+          }
+        ],
+        "created": "2026-12-28",
         "end": null,
         "status": "open"
       }
