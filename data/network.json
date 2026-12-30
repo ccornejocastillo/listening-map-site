@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T11:14:23Z",
+  "generated_at": "2026-12-30T10:53:52Z",
   "nodes": [
     {
       "id": "6MxyNXnnmwQwdW2PD0gXYO",
@@ -120,6 +120,14 @@
       "weight": 1,
       "favorite": true,
       "scene": "s3"
+    },
+    {
+      "id": "56ZTgzPBDge0OvCGgMO3OY",
+      "name": "Beach House",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false,
+      "scene": "s2"
     },
     {
       "id": "5M52tdBnJaKSvOpJGz8mfZ",
@@ -334,6 +342,13 @@
       "scene": "s3"
     },
     {
+      "id": "3ohcHMuUq1717s8AH17hfT",
+      "name": "The White Buffalo",
+      "kind": "yours",
+      "weight": 1,
+      "favorite": false
+    },
+    {
       "id": "6uNoywBI6pGJedmCrlM7Eo",
       "name": "teodioteodio",
       "kind": "yours",
@@ -354,14 +369,6 @@
       "weight": 1,
       "favorite": false,
       "scene": "s7"
-    },
-    {
-      "id": "56ZTgzPBDge0OvCGgMO3OY",
-      "name": "Beach House",
-      "kind": "rec",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s2"
     },
     {
       "id": "3j7kmtxJ0aptdHr9ZCnEkp",
@@ -391,14 +398,6 @@
       "kind": "rec",
       "weight": 1,
       "favorite": false
-    },
-    {
-      "id": "6rX8AFY10dsJkJsv23Z9Um",
-      "name": "Karnivool",
-      "kind": "rec",
-      "weight": 1,
-      "favorite": false,
-      "scene": "s1"
     },
     {
       "id": "2CWWgbxApjbyByxBBCvGTm",
@@ -495,16 +494,6 @@
     }
   ],
   "edges": [
-    {
-      "source": "3zmfs9cQwzJl575W1ZYXeT",
-      "target": "56ZTgzPBDge0OvCGgMO3OY",
-      "kind": "anchor"
-    },
-    {
-      "source": "2yEwvVSSSUkcLeSTNyHKh8",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
-      "kind": "anchor"
-    },
     {
       "source": "38uWD5h115pdz278q4rwZW",
       "target": "2CWWgbxApjbyByxBBCvGTm",
@@ -648,12 +637,6 @@
       "target": "2ziB7fzrXBoh1HUPS6sVFn",
       "kind": "similar",
       "weight": 1
-    },
-    {
-      "source": "4DFhHyjvGYa9wxdHUjtDkc",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
-      "kind": "similar",
-      "weight": 2
     },
     {
       "source": "4DFhHyjvGYa9wxdHUjtDkc",
@@ -927,12 +910,6 @@
     },
     {
       "source": "3NW2VkBpoHFv327eSuH490",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "3NW2VkBpoHFv327eSuH490",
       "target": "1l2cyuwystFDLEnXr254a1",
       "kind": "similar",
       "weight": 2
@@ -998,30 +975,6 @@
       "weight": 1
     },
     {
-      "source": "6rX8AFY10dsJkJsv23Z9Um",
-      "target": "5NXHXK6hOCotCF8lvGM1I0",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "6rX8AFY10dsJkJsv23Z9Um",
-      "target": "1l2cyuwystFDLEnXr254a1",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "6rX8AFY10dsJkJsv23Z9Um",
-      "target": "38uWD5h115pdz278q4rwZW",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "2CWWgbxApjbyByxBBCvGTm",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
-      "kind": "similar",
-      "weight": 1
-    },
-    {
       "source": "2CWWgbxApjbyByxBBCvGTm",
       "target": "5NXHXK6hOCotCF8lvGM1I0",
       "kind": "similar",
@@ -1080,12 +1033,6 @@
       "target": "5eAWCfyUhZtHHtBdNk56l1",
       "kind": "similar",
       "weight": 1
-    },
-    {
-      "source": "5TdXaKb1xnSzfFc0a0SlcW",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
-      "kind": "similar",
-      "weight": 2
     },
     {
       "source": "5TdXaKb1xnSzfFc0a0SlcW",
@@ -1245,12 +1192,6 @@
     },
     {
       "source": "5yjbUO1Jocui7RKE30zfLT",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "5yjbUO1Jocui7RKE30zfLT",
       "target": "2CWWgbxApjbyByxBBCvGTm",
       "kind": "similar",
       "weight": 2
@@ -1330,18 +1271,6 @@
     {
       "source": "4lrBMUSk8PiNnCEZfsmPAk",
       "target": "5yjbUO1Jocui7RKE30zfLT",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "2yEwvVSSSUkcLeSTNyHKh8",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
-      "kind": "similar",
-      "weight": 2
-    },
-    {
-      "source": "7hUmeNCy16IbVdufW26t2H",
-      "target": "6rX8AFY10dsJkJsv23Z9Um",
       "kind": "similar",
       "weight": 2
     },
