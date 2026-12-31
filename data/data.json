@@ -1,9 +1,9 @@
 {
   "version": 10,
-  "generated_at": "2026-12-30T10:53:54Z",
+  "generated_at": "2026-12-31T11:11:50Z",
   "window": {
-    "start": "2026-12-23T10:53:54Z",
-    "end": "2026-12-30T10:53:54Z"
+    "start": "2026-12-24T11:11:50Z",
+    "end": "2026-12-31T11:11:50Z"
   },
   "batch": {
     "id": "2026-12-28",
@@ -69,7 +69,7 @@
   "next_batch": "2027-01-04",
   "graph": {
     "start": "2026-11-16",
-    "today": "2026-12-30",
+    "today": "2026-12-31",
     "weeks": [
       {
         "start": "2026-11-16",
@@ -814,8 +814,8 @@
           }
         ],
         "created": "2026-12-02",
-        "end": null,
-        "status": "open"
+        "end": "2026-12-31",
+        "status": "paused"
       },
       {
         "type": "roots",
@@ -838,7 +838,7 @@
           {
             "name": "Deftones",
             "played": true,
-            "last_played": "2026-12-28"
+            "last_played": "2026-12-30"
           }
         ],
         "created": "2026-12-04",
@@ -1202,7 +1202,7 @@
           {
             "name": "Hum",
             "played": true,
-            "last_played": "2026-12-28"
+            "last_played": "2026-12-30"
           }
         ],
         "created": "2026-12-28",
